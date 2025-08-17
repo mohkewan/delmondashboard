@@ -1,0 +1,3317 @@
+{
+  "connection_successful": true,
+  "exploration_date": "2025-08-17T09:41:17.435925",
+  "total_tables": 295,
+  "key_tables": {
+    "Employees": {
+      "exists": true,
+      "record_count": 84,
+      "columns": [
+        {
+          "name": "Id",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "Name",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "DepId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ManegerID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Address",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "IDentityId",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "Date",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "EmpState",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "JobTitle",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 50
+        },
+        {
+          "name": "PhoneNum",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 50
+        },
+        {
+          "name": "UserId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "vacationdays",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "TaskManegerID",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 500
+        },
+        {
+          "name": "AttendanceEmpNo",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 500
+        },
+        {
+          "name": "BirthDatetime",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "NationalNo",
+          "type": "varchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "AccountId",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 100
+        },
+        {
+          "name": "ExperiencesYears",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "BankId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "JobId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "DepartmentId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "genderId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CountryId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ReligionId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "MaritalStatusId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "NationalityId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IdentityTypeId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "LocationId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "QualificationId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "JobManagementCategory",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CategoryTitle",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "ManagementTreeId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "DepartmentTreeId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "UnitTreeId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "SubUnitTreeId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        }
+      ],
+      "sample_data": [
+        {
+          "Id": "1",
+          "Name": "ايمن السروري",
+          "DepId": "22",
+          "ManegerID": "9",
+          "Address": "الرياض",
+          "IDentityId": "2475419046",
+          "Date": "2018-09-13 02:00:00",
+          "EmpState": "1",
+          "JobTitle": "مهندس برمجيات",
+          "PhoneNum": "966530895742",
+          "UserId": "2",
+          "vacationdays": "30",
+          "TaskManegerID": null,
+          "AttendanceEmpNo": "1",
+          "BirthDatetime": "1989-01-01 03:00:00",
+          "NationalNo": null,
+          "AccountId": null,
+          "ExperiencesYears": null,
+          "BankId": "17",
+          "JobId": null,
+          "DepartmentId": null,
+          "genderId": "1",
+          "CountryId": "1",
+          "ReligionId": "1",
+          "MaritalStatusId": "1",
+          "NationalityId": "2",
+          "IdentityTypeId": "1",
+          "LocationId": null,
+          "QualificationId": null,
+          "JobManagementCategory": null,
+          "CategoryTitle": null,
+          "ManagementTreeId": null,
+          "DepartmentTreeId": null,
+          "UnitTreeId": null,
+          "SubUnitTreeId": null
+        },
+        {
+          "Id": "3",
+          "Name": "صالح ابراهيم الضبيعي ",
+          "DepId": "1",
+          "ManegerID": "3",
+          "Address": "الرياض",
+          "IDentityId": null,
+          "Date": null,
+          "EmpState": "1",
+          "JobTitle": "مدير عام",
+          "PhoneNum": null,
+          "UserId": "4",
+          "vacationdays": "30",
+          "TaskManegerID": null,
+          "AttendanceEmpNo": "0000004",
+          "BirthDatetime": null,
+          "NationalNo": null,
+          "AccountId": null,
+          "ExperiencesYears": null,
+          "BankId": "1",
+          "JobId": null,
+          "DepartmentId": null,
+          "genderId": "1",
+          "CountryId": "1",
+          "ReligionId": "1",
+          "MaritalStatusId": "1",
+          "NationalityId": "1",
+          "IdentityTypeId": "1",
+          "LocationId": null,
+          "QualificationId": null,
+          "JobManagementCategory": null,
+          "CategoryTitle": null,
+          "ManagementTreeId": null,
+          "DepartmentTreeId": null,
+          "UnitTreeId": null,
+          "SubUnitTreeId": null
+        },
+        {
+          "Id": "5",
+          "Name": "محمود خالد",
+          "DepId": "5",
+          "ManegerID": "74",
+          "Address": "الرياض",
+          "IDentityId": "2404269538",
+          "Date": "2016-02-15 00:00:00",
+          "EmpState": "1",
+          "JobTitle": "محاسب عام",
+          "PhoneNum": "0555943047",
+          "UserId": "6",
+          "vacationdays": "30",
+          "TaskManegerID": "73",
+          "AttendanceEmpNo": "0000006",
+          "BirthDatetime": null,
+          "NationalNo": null,
+          "AccountId": null,
+          "ExperiencesYears": null,
+          "BankId": "1",
+          "JobId": null,
+          "DepartmentId": null,
+          "genderId": "1",
+          "CountryId": "1",
+          "ReligionId": "1",
+          "MaritalStatusId": "1",
+          "NationalityId": "3",
+          "IdentityTypeId": "1",
+          "LocationId": null,
+          "QualificationId": null,
+          "JobManagementCategory": null,
+          "CategoryTitle": null,
+          "ManagementTreeId": null,
+          "DepartmentTreeId": null,
+          "UnitTreeId": null,
+          "SubUnitTreeId": null
+        }
+      ]
+    },
+    "Company": {
+      "exists": true,
+      "record_count": 0,
+      "columns": [
+        {
+          "name": "Id",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "Name",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "NameEn",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "Address",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "Phone",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "Fax",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "Note",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "LocationId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CompanyMajorId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        }
+      ],
+      "sample_data": []
+    },
+    "Department": {
+      "exists": true,
+      "record_count": 22,
+      "columns": [
+        {
+          "name": "Id",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "Name",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 250
+        },
+        {
+          "name": "MangerID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ContactInformation",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        }
+      ],
+      "sample_data": [
+        {
+          "Id": "1",
+          "Name": "إدارة عليا",
+          "MangerID": "9",
+          "ContactInformation": null
+        },
+        {
+          "Id": "4",
+          "Name": "ذكاء الإدارة ",
+          "MangerID": "1",
+          "ContactInformation": null
+        },
+        {
+          "Id": "5",
+          "Name": "ادارة مالية",
+          "MangerID": "74",
+          "ContactInformation": null
+        }
+      ]
+    },
+    "Customers": {
+      "exists": true,
+      "record_count": 359,
+      "columns": [
+        {
+          "name": "Id",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "Name",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 500
+        },
+        {
+          "name": "cardnum",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 100
+        },
+        {
+          "name": "telnum",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 50
+        },
+        {
+          "name": "stnum",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 100
+        },
+        {
+          "name": "recordnum",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 100
+        },
+        {
+          "name": "othername",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 500
+        },
+        {
+          "name": "othercardnum",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 50
+        },
+        {
+          "name": "ststarttime",
+          "type": "date",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "stendtime",
+          "type": "date",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "worker",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 1000
+        },
+        {
+          "name": "AccountID",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 100
+        },
+        {
+          "name": "Email",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 500
+        },
+        {
+          "name": "location",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 500
+        },
+        {
+          "name": "EInvoiceCompanyInfoId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "collectPhoneNumber",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 500
+        }
+      ],
+      "sample_data": [
+        {
+          "Id": "1",
+          "Name": "البنك الأهلي السعودي ",
+          "cardnum": null,
+          "telnum": "966544479098",
+          "stnum": "300002471100003",
+          "recordnum": "4030001588",
+          "othername": "رامي عمر سعد الذبياني",
+          "othercardnum": null,
+          "ststarttime": null,
+          "stendtime": null,
+          "worker": null,
+          "AccountID": "0102001001",
+          "Email": "Rami.saad@msn.com",
+          "location": "مركز الملك عبدالله المالي - طريق الملك فهد - حي العقيق 3208 وحدة رقم 778 الرمز البريدي  13519 الرقم الإضافي 6676",
+          "EInvoiceCompanyInfoId": "47",
+          "collectPhoneNumber": " 966545550052 , 966552302395"
+        },
+        {
+          "Id": "2",
+          "Name": "الشركة الدولية المتطورة للادوية والمستحضرات الطبية",
+          "cardnum": null,
+          "telnum": "966531191791",
+          "stnum": "300240839700003",
+          "recordnum": "4030144797",
+          "othername": null,
+          "othercardnum": null,
+          "ststarttime": null,
+          "stendtime": null,
+          "worker": null,
+          "AccountID": "0102001002",
+          "Email": null,
+          "location": null,
+          "EInvoiceCompanyInfoId": "4",
+          "collectPhoneNumber": null
+        },
+        {
+          "Id": "3",
+          "Name": "الشركة العربية لتجارة العود والعطورات الشرقية ",
+          "cardnum": null,
+          "telnum": "966593234411",
+          "stnum": "310770636310003",
+          "recordnum": "1010062408",
+          "othername": "ريان الغفيلي",
+          "othercardnum": null,
+          "ststarttime": null,
+          "stendtime": null,
+          "worker": null,
+          "AccountID": "0102001003",
+          "Email": "leasing@arabianoud.co",
+          "location": null,
+          "EInvoiceCompanyInfoId": "50",
+          "collectPhoneNumber": "966538992224"
+        }
+      ]
+    },
+    "Invoice": {
+      "exists": true,
+      "record_count": 8709,
+      "columns": [
+        {
+          "name": "Id",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "AqdId",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ProjectId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ProjectAccountID",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 100
+        },
+        {
+          "name": "CostumerID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CostumerAccount",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 100
+        },
+        {
+          "name": "Amount",
+          "type": "decimal",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "Discount",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "TaxOld",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Tax",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ServicesTax",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "TaxTotal",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Total",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "PeriodStart",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "PeriodEnd",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CustomerTaxNumber",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "InCharge",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AddedDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AddedBy",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CompanyID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "TransactionsCreated",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "OtherAmount",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "OtherTotals",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "OtherNote",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "CreatedManually",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Note",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "CaluculateOtherInfo",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsTaxManual",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "QRCode",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "PayNo",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "TempID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "PeriodID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsActive",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "InvoiceType",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "NoteId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        }
+      ],
+      "sample_data": [
+        {
+          "Id": "2547",
+          "AqdId": "10874",
+          "ProjectId": "9",
+          "ProjectAccountID": "0402001004",
+          "CostumerID": "57",
+          "CostumerAccount": "0102001057",
+          "Amount": "60000.0000",
+          "Discount": "0.0000",
+          "TaxOld": null,
+          "Tax": "0.0000",
+          "ServicesTax": "0.0000",
+          "TaxTotal": "0.0000",
+          "Total": "60000.0000",
+          "PeriodStart": "2021-02-01 00:00:00",
+          "PeriodEnd": "2021-08-01 00:00:00",
+          "CustomerTaxNumber": null,
+          "InCharge": null,
+          "AddedDate": "2021-01-21 10:06:45.400000",
+          "AddedBy": "3",
+          "CompanyID": "1",
+          "TransactionsCreated": "True",
+          "OtherAmount": "0.00",
+          "OtherTotals": "0.00",
+          "OtherNote": null,
+          "CreatedManually": null,
+          "Note": "ملغي",
+          "CaluculateOtherInfo": null,
+          "IsTaxManual": null,
+          "QRCode": null,
+          "PayNo": null,
+          "TempID": null,
+          "PeriodID": "1",
+          "IsActive": null,
+          "InvoiceType": null,
+          "NoteId": null
+        },
+        {
+          "Id": "2548",
+          "AqdId": "10874",
+          "ProjectId": "9",
+          "ProjectAccountID": "0402001004",
+          "CostumerID": "57",
+          "CostumerAccount": "0102001057",
+          "Amount": "60000.0000",
+          "Discount": "0.0000",
+          "TaxOld": "9000.0000",
+          "Tax": "9000.0000",
+          "ServicesTax": "0.0000",
+          "TaxTotal": "9000.0000",
+          "Total": "69000.0000",
+          "PeriodStart": "2021-08-01 00:00:00",
+          "PeriodEnd": "2022-02-01 00:00:00",
+          "CustomerTaxNumber": null,
+          "InCharge": null,
+          "AddedDate": "2021-09-02 12:22:06.550000",
+          "AddedBy": "3",
+          "CompanyID": "1",
+          "TransactionsCreated": "False",
+          "OtherAmount": "0.00",
+          "OtherTotals": "0.00",
+          "OtherNote": null,
+          "CreatedManually": null,
+          "Note": null,
+          "CaluculateOtherInfo": null,
+          "IsTaxManual": null,
+          "QRCode": null,
+          "PayNo": null,
+          "TempID": null,
+          "PeriodID": "1",
+          "IsActive": null,
+          "InvoiceType": null,
+          "NoteId": null
+        },
+        {
+          "Id": "2549",
+          "AqdId": "10874",
+          "ProjectId": "9",
+          "ProjectAccountID": "0402001004",
+          "CostumerID": "57",
+          "CostumerAccount": "0102001057",
+          "Amount": "60000.0000",
+          "Discount": "0.0000",
+          "TaxOld": null,
+          "Tax": "0.0000",
+          "ServicesTax": "0.0000",
+          "TaxTotal": "0.0000",
+          "Total": "60000.0000",
+          "PeriodStart": "2022-02-01 00:00:00",
+          "PeriodEnd": "2022-08-01 00:00:00",
+          "CustomerTaxNumber": null,
+          "InCharge": null,
+          "AddedDate": "2021-01-21 10:06:45.417000",
+          "AddedBy": "3",
+          "CompanyID": "1",
+          "TransactionsCreated": null,
+          "OtherAmount": "0.00",
+          "OtherTotals": "0.00",
+          "OtherNote": null,
+          "CreatedManually": null,
+          "Note": " مقابل استحقاق إيجارات   خلال الفترة من 2022/02/01 إلى 2022/08/01",
+          "CaluculateOtherInfo": null,
+          "IsTaxManual": null,
+          "QRCode": null,
+          "PayNo": null,
+          "TempID": "2042",
+          "PeriodID": "2",
+          "IsActive": null,
+          "InvoiceType": null,
+          "NoteId": null
+        }
+      ]
+    },
+    "PaymentVoucher": {
+      "exists": false,
+      "error": "('ODBC SQL type -155 is not yet supported.  column-index=11  type=-155', 'HY106')"
+    },
+    "ReceiptVoucher": {
+      "exists": true,
+      "record_count": 3,
+      "columns": [
+        {
+          "name": "Id",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "RefereceID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "PriodicID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AttachmentsCount",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "PaymentType",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "TotalAmount",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "DeliverID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "DeliverName",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "CostCenter",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "TaxID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "VoucherDateAr",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "VoucherDateEn",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Photo",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "Note",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "CameFromType",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CameFromID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CompanyID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AddedBy",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AddedDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsActive",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "PeriodID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsReviewed",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ReviewedBy",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ReviewedDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsConfirmed",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ConfirmedBy",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ConfirmedDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsClosed",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ClosedBy",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ClosedDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "UpdateBy",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "UpdateDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CurrentSate",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsPosted",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "PostedBy",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "PostedDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AccountID",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "RecordNo",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "Attachments",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "old_costceter",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AqdId",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        }
+      ],
+      "sample_data": [
+        {
+          "Id": "1",
+          "RefereceID": null,
+          "PriodicID": null,
+          "AttachmentsCount": null,
+          "PaymentType": null,
+          "TotalAmount": "100.00",
+          "DeliverID": null,
+          "DeliverName": null,
+          "CostCenter": null,
+          "TaxID": null,
+          "VoucherDateAr": "2021-11-06 07:19:03.987000",
+          "VoucherDateEn": "2021-11-06 07:19:03.987000",
+          "Photo": null,
+          "Note": null,
+          "CameFromType": null,
+          "CameFromID": null,
+          "CompanyID": "1",
+          "AddedBy": "2",
+          "AddedDate": "2021-11-06 07:19:03.987000",
+          "IsActive": "True",
+          "PeriodID": "1",
+          "IsReviewed": "False",
+          "ReviewedBy": null,
+          "ReviewedDate": null,
+          "IsConfirmed": "False",
+          "ConfirmedBy": null,
+          "ConfirmedDate": null,
+          "IsClosed": "False",
+          "ClosedBy": null,
+          "ClosedDate": null,
+          "UpdateBy": null,
+          "UpdateDate": null,
+          "CurrentSate": "0",
+          "IsPosted": "True",
+          "PostedBy": "2",
+          "PostedDate": "2021-11-06 10:19:42.917000",
+          "AccountID": "0303002",
+          "RecordNo": null,
+          "Attachments": null,
+          "old_costceter": null,
+          "AqdId": null
+        },
+        {
+          "Id": "2",
+          "RefereceID": null,
+          "PriodicID": "1",
+          "AttachmentsCount": null,
+          "PaymentType": null,
+          "TotalAmount": "20.00",
+          "DeliverID": null,
+          "DeliverName": null,
+          "CostCenter": null,
+          "TaxID": null,
+          "VoucherDateAr": null,
+          "VoucherDateEn": "2021-11-09 12:00:00",
+          "Photo": null,
+          "Note": "تجربة ",
+          "CameFromType": null,
+          "CameFromID": null,
+          "CompanyID": "1",
+          "AddedBy": "1",
+          "AddedDate": "2021-11-09 10:52:52.203000",
+          "IsActive": "True",
+          "PeriodID": "1",
+          "IsReviewed": null,
+          "ReviewedBy": null,
+          "ReviewedDate": null,
+          "IsConfirmed": null,
+          "ConfirmedBy": null,
+          "ConfirmedDate": null,
+          "IsClosed": null,
+          "ClosedBy": null,
+          "ClosedDate": null,
+          "UpdateBy": null,
+          "UpdateDate": null,
+          "CurrentSate": null,
+          "IsPosted": "True",
+          "PostedBy": "1",
+          "PostedDate": "2021-11-09 10:52:52.657000",
+          "AccountID": "0102003001",
+          "RecordNo": "2021-(1)",
+          "Attachments": null,
+          "old_costceter": null,
+          "AqdId": null
+        },
+        {
+          "Id": "3",
+          "RefereceID": null,
+          "PriodicID": null,
+          "AttachmentsCount": null,
+          "PaymentType": null,
+          "TotalAmount": "500.00",
+          "DeliverID": null,
+          "DeliverName": null,
+          "CostCenter": null,
+          "TaxID": null,
+          "VoucherDateAr": "2023-08-15 09:45:57.997000",
+          "VoucherDateEn": "2023-08-15 09:45:57.997000",
+          "Photo": null,
+          "Note": "610 - عهدة ضيافة مهندسين من ابو صالح 28/7",
+          "CameFromType": null,
+          "CameFromID": null,
+          "CompanyID": "1",
+          "AddedBy": "14",
+          "AddedDate": "2023-08-15 09:45:57.997000",
+          "IsActive": "True",
+          "PeriodID": "3",
+          "IsReviewed": "False",
+          "ReviewedBy": null,
+          "ReviewedDate": null,
+          "IsConfirmed": "False",
+          "ConfirmedBy": null,
+          "ConfirmedDate": null,
+          "IsClosed": "False",
+          "ClosedBy": null,
+          "ClosedDate": null,
+          "UpdateBy": null,
+          "UpdateDate": "2023-08-15 15:22:27.750000",
+          "CurrentSate": "0",
+          "IsPosted": "True",
+          "PostedBy": "14",
+          "PostedDate": "2023-08-15 15:22:28.170000",
+          "AccountID": "0102003003",
+          "RecordNo": "2023-(1)",
+          "Attachments": null,
+          "old_costceter": null,
+          "AqdId": null
+        }
+      ]
+    },
+    "Attendance": {
+      "exists": true,
+      "record_count": 12837,
+      "columns": [
+        {
+          "name": "Id",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "EmployeeID",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "WorkDay",
+          "type": "date",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AttendTime",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "LeaveTime",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "PeriodInHours",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "PeriodInMinutes",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "RemainingMinutes",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ConfirmedMinutes",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Status",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Note",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "ConfirmedBy",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "UserId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AttLogId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "TotalHours",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "WorkDayTitle",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 500
+        },
+        {
+          "name": "IsWorkWahy",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        }
+      ],
+      "sample_data": [
+        {
+          "Id": "1",
+          "EmployeeID": "0000002",
+          "WorkDay": "2023-02-01",
+          "AttendTime": "2023-02-01 09:28:47",
+          "LeaveTime": "2023-02-01 16:07:54",
+          "PeriodInHours": "6",
+          "PeriodInMinutes": "39",
+          "RemainingMinutes": "-39",
+          "ConfirmedMinutes": "-39",
+          "Status": "1",
+          "Note": null,
+          "ConfirmedBy": "2",
+          "UserId": "2",
+          "AttLogId": "762",
+          "TotalHours": "6",
+          "WorkDayTitle": "الأربعاء",
+          "IsWorkWahy": "True"
+        },
+        {
+          "Id": "2",
+          "EmployeeID": "0000005",
+          "WorkDay": "2023-02-01",
+          "AttendTime": "2023-02-01 09:37:01",
+          "LeaveTime": "2023-02-01 15:57:49",
+          "PeriodInHours": "6",
+          "PeriodInMinutes": "20",
+          "RemainingMinutes": "-20",
+          "ConfirmedMinutes": "-20",
+          "Status": "1",
+          "Note": null,
+          "ConfirmedBy": "2",
+          "UserId": "2",
+          "AttLogId": "766",
+          "TotalHours": "6",
+          "WorkDayTitle": "الأربعاء",
+          "IsWorkWahy": "True"
+        },
+        {
+          "Id": "3",
+          "EmployeeID": "0000006",
+          "WorkDay": "2023-02-01",
+          "AttendTime": "2023-02-01 09:34:16",
+          "LeaveTime": "2023-02-01 15:40:43",
+          "PeriodInHours": "6",
+          "PeriodInMinutes": "6",
+          "RemainingMinutes": "-6",
+          "ConfirmedMinutes": "-6",
+          "Status": "1",
+          "Note": null,
+          "ConfirmedBy": "2",
+          "UserId": "2",
+          "AttLogId": "763",
+          "TotalHours": "6",
+          "WorkDayTitle": "الأربعاء",
+          "IsWorkWahy": "True"
+        }
+      ]
+    },
+    "SalaryMonthly": {
+      "exists": true,
+      "record_count": 0,
+      "columns": [
+        {
+          "name": "Id",
+          "type": "bigint",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "EmployId",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "MonthID",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "MonthName",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 50
+        },
+        {
+          "name": "EmpDwamDaysCount",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "EmpAbsentDaysCount",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "EmpDwamHourCount",
+          "type": "float",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "EmpAbsenHourCount",
+          "type": "float",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CountofYearlyTakingDays",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CountOfMaradiaTaking",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CountOfTaweeedDays",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AccountStatusThisMonth",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsCash",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "YearlyLeaveBalance",
+          "type": "float",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Yrly_Blnce_Added_thisMonth",
+          "type": "float",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CountofYearlyTaking_inHour",
+          "type": "float",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsExceptedFromPartDwam",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "DwamPeriod",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "SnwiaTasfia_thisMonth",
+          "type": "float",
+          "nullable": true,
+          "max_length": null
+        }
+      ],
+      "sample_data": []
+    },
+    "Project": {
+      "exists": true,
+      "record_count": 20,
+      "columns": [
+        {
+          "name": "Id",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "Name",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 50
+        },
+        {
+          "name": "Latitude",
+          "type": "float",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Longitude",
+          "type": "float",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Locations",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 500
+        },
+        {
+          "name": "ParentID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AccountID",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "IsMain",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Floors",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsCanceled",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ClassId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ArticurtueImgSvg",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        }
+      ],
+      "sample_data": [
+        {
+          "Id": "1",
+          "Name": "جازان1",
+          "Latitude": "0.0",
+          "Longitude": "0.0",
+          "Locations": "جازان",
+          "ParentID": "1",
+          "AccountID": "0402001",
+          "IsMain": "False",
+          "Floors": null,
+          "IsCanceled": null,
+          "ClassId": "5",
+          "ArticurtueImgSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:svg=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" width=\"800\" height=\"400\" id=\"svgcontent\" x=\"800\" y=\"400\" viewBox=\"0 0 2000 1000\" overflow=\"visible\"><!-- Created with SVG-edit - https://github.com/SVG-Edit/svgedit--><defs><symbol xmlns=\"http://www.w3.org/2000/svg\" height=\"800px\" id=\"svg_1\" viewBox=\"0 0 24 24\" width=\"800px\"><path d=\"M7,12L17,12M8,8.5C8,8.5 9,9 10,9C11.5,9 12.5,8 14,8C15,8 16,8.5 16,8.5M8,15.5C8,15.5 9,16 10,16C11.5,16 12.5,15 14,15C15,15 16,15.5 16,15.5M21,12C21,16.97 16.97,21 12,21C7.03,21 3,16.97 3,12C3,7.03 7.03,3 12,3C16.97,3 21,7.03 21,12z\" stroke=\"#000000\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" id=\"svg_3\"></path></symbol><symbol xmlns=\"http://www.w3.org/2000/svg\" width=\"800px\" height=\"800px\" viewBox=\"0 0 24 24\" id=\"svg_4\"><path d=\"M7,12L17,12M8,8.5C8,8.5 9,9 10,9C11.5,9 12.5,8 14,8C15,8 16,8.5 16,8.5M8,15.5C8,15.5 9,16 10,16C11.5,16 12.5,15 14,15C15,15 16,15.5 16,15.5M21,12C21,16.97 16.97,21 12,21C7.03,21 3,16.97 3,12C3,7.03 7.03,3 12,3C16.97,3 21,7.03 21,12z\" stroke=\"#000000\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" id=\"svg_6\"></path></symbol><symbol xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" id=\"svg_7\" width=\"800px\" height=\"800px\" viewBox=\"0 0 27.834 27.834\"><g id=\"svg_9\"><path d=\"M13.92,0C6.24,0 0,6.24 0,13.92S6.24,27.83 13.92,27.83S27.83,21.59 27.83,13.92S21.59,0 13.92,0zM13.92,24.83C7.9,24.83 3,19.94 3,13.92C3,7.9 7.9,3 13.92,3C19.94,3 24.83,7.9 24.83,13.92C24.83,19.94 19.94,24.83 13.92,24.83zM22.54,13.92L16.83,19.63L16.83,16.02L5.38,16.02L5.38,11.81L16.83,11.81L16.83,8.21L22.54,13.92z\" id=\"svg_10\"></path></g></symbol></defs><g class=\"layer\" style=\"pointer-events:all\"><title style=\"pointer-events:inherit\">Layer 1</title></g></svg>"
+        },
+        {
+          "Id": "2",
+          "Name": "جازان2-صالات",
+          "Latitude": null,
+          "Longitude": null,
+          "Locations": "جازان",
+          "ParentID": "2",
+          "AccountID": "0402002",
+          "IsMain": null,
+          "Floors": "6",
+          "IsCanceled": null,
+          "ClassId": null,
+          "ArticurtueImgSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1600\" height=\"1200\" viewBox=\"0 0 800.000 600.000\" version=\"1.1\" id=\"svgcontent\" overflow=\"visible\" x=\"1600\" y=\"1200\"><title>Produce by Acme CAD Converter</title><desc>Produce by Acme CAD Converter</desc><g class=\"layer\" style=\"pointer-events:all\"><title style=\"pointer-events:inherit\">Layer 1</title><path d=\"M776.24,287.97L777.05,287.7M777.05,287.7L778.27,286.89M778.27,286.89L778.27,292.57\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_1\"></path><path d=\"M797.63,234.32L3.11,234.32\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_2\"></path><path d=\"M6.49,251.24L6.49,348.76\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_3\"></path><path d=\"M6.49,348.76L2.26,348.76\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_4\"></path><path d=\"M2.26,348.76L2.26,365.68\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_5\"></path><path d=\"M2.26,365.68L19.19,365.68\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_6\"></path><path d=\"M19.19,365.68L19.19,361.24\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_7\"></path><path d=\"M19.19,361.24L780.71,361.24\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_8\"></path><path d=\"M261.82,361.24L261.82,361.24\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_9\"></path><path d=\"M521.16,348.76L521.16,348.76\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_10\"></path><path d=\"M538.08,361.24L538.08,361.24\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_11\"></path><path d=\"M780.71,361.24L780.71,365.68\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_12\"></path><path d=\"M780.71,365.68L797.63,365.68\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_13\"></path><path d=\"M797.63,365.68L797.63,348.76\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_14\"></path><path d=\"M797.63,348.76L793.4,348.76\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_15\"></path><path d=\"M758.79,234.32L759.64,234.32L759.64,361.24L758.79,361.24L758.79,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_16\"></path><path d=\"M724.61,234.32L725.46,234.32L725.46,361.24L724.61,361.24L724.61,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_17\"></path><path d=\"M690.43,234.32L691.27,234.32L691.27,361.24L690.43,361.24L690.43,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_18\"></path><path d=\"M656.24,234.32L657.09,234.32L657.09,361.24L656.24,361.24L656.24,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_19\"></path><path d=\"M622.06,234.32L622.9,234.32L622.9,361.24L622.06,361.24L622.06,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_20\"></path><path d=\"M587.87,234.32L588.72,234.32L588.72,361.24L587.87,361.24L587.87,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_21\"></path><path d=\"M553.69,234.32L554.54,234.32L554.54,361.24L553.69,361.24L553.69,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_22\"></path><path d=\"M485.32,234.32L486.17,234.32L486.17,360.39L485.32,360.39L485.32,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_23\"></path><path d=\"M451.14,234.32L451.98,234.32L451.98,360.39L451.14,360.39L451.14,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_24\"></path><path d=\"M416.95,234.32L417.8,234.32L417.8,361.24L416.95,361.24L416.95,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_25\"></path><path d=\"M382.77,234.32L383.62,234.32L383.62,361.24L382.77,361.24L382.77,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_26\"></path><path d=\"M348.59,234.32L349.43,234.32L349.43,360.39L348.59,360.39L348.59,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_27\"></path><path d=\"M314.4,234.32L315.25,234.32L315.25,360.39L314.4,360.39L314.4,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_28\"></path><path d=\"M280.22,234.32L281.07,234.32L281.07,360.39L280.22,360.39L280.22,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_29\"></path><path d=\"M246.04,234.32L246.88,234.32L246.88,361.24L246.04,361.24L246.04,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_30\"></path><path d=\"M211.85,234.32L212.7,234.32L212.7,361.24L211.85,361.24L211.85,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_31\"></path><path d=\"M177.67,234.32L178.51,234.32L178.51,361.24L177.67,361.24L177.67,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_32\"></path><path d=\"M143.48,234.32L144.33,234.32L144.33,361.24L143.48,361.24L143.48,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_33\"></path><path d=\"M109.3,234.32L110.15,234.32L110.15,361.24L109.3,361.24L109.3,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_34\"></path><path d=\"M40.93,234.32L41.78,234.32L41.78,361.24L40.93,361.24L40.93,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_35\"></path><path d=\"M75.12,234.32L75.96,234.32L75.96,361.24L75.12,361.24L75.12,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_36\"></path><path d=\"M742.46,288.24L742.46,287.97M742.46,287.97L742.87,287.43M742.87,287.43L743.28,287.16M743.28,287.16L744.09,286.89M744.09,286.89L745.71,286.89M745.71,286.89L746.52,287.16M746.52,287.16L746.92,287.43M746.92,287.43L747.33,287.97M747.33,287.97L747.33,288.51M747.33,288.51L746.92,289.05M746.92,289.05L746.11,289.86M746.11,289.86L742.06,292.57M742.06,292.57L747.73,292.57\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_37\"></path><path d=\"M708.69,286.89L713.15,286.89M713.15,286.89L710.71,289.05M710.71,289.05L711.93,289.05M711.93,289.05L712.74,289.32M712.74,289.32L713.15,289.59M713.15,289.59L713.55,290.4M713.55,290.4L713.55,290.95M713.55,290.95L713.15,291.76M713.15,291.76L712.33,292.3M712.33,292.3L711.12,292.57M711.12,292.57L709.9,292.57M709.9,292.57L708.69,292.3M708.69,292.3L708.28,292.03M708.28,292.03L707.88,291.49\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_38\"></path><path d=\"M677.75,286.89L673.69,290.68M673.69,290.68L679.77,290.68M677.75,286.89L677.75,292.57\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_39\"></path><path d=\"M644.37,286.89L640.32,286.89M640.32,286.89L639.91,289.32M639.91,289.32L640.32,289.05M640.32,289.05L641.53,288.78M641.53,288.78L642.75,288.78M642.75,288.78L643.97,289.05M643.97,289.05L644.78,289.59M644.78,289.59L645.18,290.4M645.18,290.4L645.18,290.95M645.18,290.95L644.78,291.76M644.78,291.76L643.97,292.3M643.97,292.3L642.75,292.57M642.75,292.57L641.53,292.57M641.53,292.57L640.32,292.3M640.32,292.3L639.91,292.03M639.91,292.03L639.51,291.49\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_40\"></path><path d=\"M610.19,287.7L609.78,287.16M609.78,287.16L608.57,286.89M608.57,286.89L607.76,286.89M607.76,286.89L606.54,287.16M606.54,287.16L605.73,287.97M605.73,287.97L605.32,289.32M605.32,289.32L605.32,290.68M605.32,290.68L605.73,291.76M605.73,291.76L606.54,292.3M606.54,292.3L607.76,292.57M607.76,292.57L608.16,292.57M608.16,292.57L609.38,292.3M609.38,292.3L610.19,291.76M610.19,291.76L610.59,290.95M610.59,290.95L610.59,290.68M610.59,290.68L610.19,289.86M610.19,289.86L609.38,289.32M609.38,289.32L608.16,289.05M608.16,289.05L607.76,289.05M607.76,289.05L606.54,289.32M606.54,289.32L605.73,289.86M605.73,289.86L605.32,290.68\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_41\"></path><path d=\"M571.14,286.89L576.82,286.89M576.82,286.89L572.76,292.57\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_42\"></path><path d=\"M538.98,286.89L537.77,287.16M537.77,287.16L537.36,287.7M537.36,287.7L537.36,288.24M537.36,288.24L537.77,288.78M537.77,288.78L538.58,289.05M538.58,289.05L540.2,289.32M540.2,289.32L541.42,289.59M541.42,289.59L542.23,290.13M542.23,290.13L542.63,290.68M542.63,290.68L542.63,291.49M542.63,291.49L542.23,292.03M542.23,292.03L541.82,292.3M541.82,292.3L540.6,292.57M540.6,292.57L538.98,292.57M538.98,292.57L537.77,292.3M537.77,292.3L537.36,292.03M537.36,292.03L536.96,291.49M536.96,291.49L536.96,290.68M536.96,290.68L537.36,290.13M537.36,290.13L538.17,289.59M538.17,289.59L539.39,289.32M539.39,289.32L541.01,289.05M541.01,289.05L541.82,288.78M541.82,288.78L542.23,288.24M542.23,288.24L542.23,287.7M542.23,287.7L541.82,287.16M541.82,287.16L540.6,286.89M540.6,286.89L538.98,286.89\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_43\"></path><path d=\"M508.04,288.78L507.64,289.59M507.64,289.59L506.83,290.13M506.83,290.13L505.61,290.4M505.61,290.4L505.2,290.4M505.2,290.4L503.99,290.13M503.99,290.13L503.18,289.59M503.18,289.59L502.77,288.78M502.77,288.78L502.77,288.51M502.77,288.51L503.18,287.7M503.18,287.7L503.99,287.16M503.99,287.16L505.2,286.89M505.2,286.89L505.61,286.89M505.61,286.89L506.83,287.16M506.83,287.16L507.64,287.7M507.64,287.7L508.04,288.78M508.04,288.78L508.04,290.13M508.04,290.13L507.64,291.49M507.64,291.49L506.83,292.3M506.83,292.3L505.61,292.57M505.61,292.57L504.8,292.57M504.8,292.57L503.58,292.3M503.58,292.3L503.18,291.76\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_44\"></path><path d=\"M468.59,287.97L469.4,287.7M469.4,287.7L470.62,286.89M470.62,286.89L470.62,292.57M477.51,286.89L476.29,287.16M476.29,287.16L475.48,287.97M475.48,287.97L475.07,289.32M475.07,289.32L475.07,290.13M475.07,290.13L475.48,291.49M475.48,291.49L476.29,292.3M476.29,292.3L477.51,292.57M477.51,292.57L478.32,292.57M478.32,292.57L479.53,292.3M479.53,292.3L480.34,291.49M480.34,291.49L480.75,290.13M480.75,290.13L480.75,289.32M480.75,289.32L480.34,287.97M480.34,287.97L479.53,287.16M479.53,287.16L478.32,286.89M478.32,286.89L477.51,286.89\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_45\"></path><path d=\"M433.83,287.97L434.65,287.7M434.65,287.7L435.86,286.89M435.86,286.89L435.86,292.57M440.32,287.97L441.13,287.7M441.13,287.7L442.35,286.89M442.35,286.89L442.35,292.57\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_46\"></path><path d=\"M399.65,287.97L400.46,287.7M400.46,287.7L401.68,286.89M401.68,286.89L401.68,292.57M406.54,288.24L406.54,287.97M406.54,287.97L406.95,287.43M406.95,287.43L407.35,287.16M407.35,287.16L408.16,286.89M408.16,286.89L409.79,286.89M409.79,286.89L410.6,287.16M410.6,287.16L411,287.43M411,287.43L411.41,287.97M411.41,287.97L411.41,288.51M411.41,288.51L411,289.05M411,289.05L410.19,289.86M410.19,289.86L406.14,292.57M406.14,292.57L411.81,292.57\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_47\"></path><path d=\"M361.98,287.97L362.79,287.7M362.79,287.7L364.01,286.89M364.01,286.89L364.01,292.57M369.28,286.89L373.73,286.89M373.73,286.89L371.3,289.05M371.3,289.05L372.52,289.05M372.52,289.05L373.33,289.32M373.33,289.32L373.73,289.59M373.73,289.59L374.14,290.4M374.14,290.4L374.14,290.95M374.14,290.95L373.73,291.76M373.73,291.76L372.92,292.3M372.92,292.3L371.71,292.57M371.71,292.57L370.49,292.57M370.49,292.57L369.28,292.3M369.28,292.3L368.87,292.03M368.87,292.03L368.46,291.49\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_48\"></path><path d=\"M327.79,287.97L328.6,287.7M328.6,287.7L329.82,286.89M329.82,286.89L329.82,292.57M338.33,286.89L334.28,290.68M334.28,290.68L340.36,290.68M338.33,286.89L338.33,292.57\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_49\"></path><path d=\"M293.61,287.97L294.42,287.7M294.42,287.7L295.64,286.89M295.64,286.89L295.64,292.57M304.96,286.89L300.91,286.89M300.91,286.89L300.5,289.32M300.5,289.32L300.91,289.05M300.91,289.05L302.12,288.78M302.12,288.78L303.34,288.78M303.34,288.78L304.56,289.05M304.56,289.05L305.37,289.59M305.37,289.59L305.77,290.4M305.77,290.4L305.77,290.95M305.77,290.95L305.37,291.76M305.37,291.76L304.56,292.3M304.56,292.3L303.34,292.57M303.34,292.57L302.12,292.57M302.12,292.57L300.91,292.3M300.91,292.3L300.5,292.03M300.5,292.03L300.1,291.49\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_50\"></path><path d=\"M259.43,287.97L260.24,287.7M260.24,287.7L261.45,286.89M261.45,286.89L261.45,292.57M270.78,287.7L270.37,287.16M270.37,287.16L269.16,286.89M269.16,286.89L268.35,286.89M268.35,286.89L267.13,287.16M267.13,287.16L266.32,287.97M266.32,287.97L265.91,289.32M265.91,289.32L265.91,290.68M265.91,290.68L266.32,291.76M266.32,291.76L267.13,292.3M267.13,292.3L268.35,292.57M268.35,292.57L268.75,292.57M268.75,292.57L269.97,292.3M269.97,292.3L270.78,291.76M270.78,291.76L271.18,290.95M271.18,290.95L271.18,290.68M271.18,290.68L270.78,289.86M270.78,289.86L269.97,289.32M269.97,289.32L268.75,289.05M268.75,289.05L268.35,289.05M268.35,289.05L267.13,289.32M267.13,289.32L266.32,289.86M266.32,289.86L265.91,290.68\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_51\"></path><path d=\"M225.24,287.97L226.05,287.7M226.05,287.7L227.27,286.89M227.27,286.89L227.27,292.57M231.73,286.89L237.4,286.89M237.4,286.89L233.35,292.57\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_52\"></path><path d=\"M191.06,287.97L191.87,287.7M191.87,287.7L193.09,286.89M193.09,286.89L193.09,292.57M199.57,286.89L198.36,287.16M198.36,287.16L197.95,287.7M197.95,287.7L197.95,288.24M197.95,288.24L198.36,288.78M198.36,288.78L199.17,289.05M199.17,289.05L200.79,289.32M200.79,289.32L202,289.59M202,289.59L202.82,290.13M202.82,290.13L203.22,290.68M203.22,290.68L203.22,291.49M203.22,291.49L202.82,292.03M202.82,292.03L202.41,292.3M202.41,292.3L201.19,292.57M201.19,292.57L199.57,292.57M199.57,292.57L198.36,292.3M198.36,292.3L197.95,292.03M197.95,292.03L197.55,291.49M197.55,291.49L197.55,290.68M197.55,290.68L197.95,290.13M197.95,290.13L198.76,289.59M198.76,289.59L199.98,289.32M199.98,289.32L201.6,289.05M201.6,289.05L202.41,288.78M202.41,288.78L202.82,288.24M202.82,288.24L202.82,287.7M202.82,287.7L202.41,287.16M202.41,287.16L201.19,286.89M201.19,286.89L199.57,286.89\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_53\"></path><path d=\"M156.87,287.97L157.69,287.7M157.69,287.7L158.9,286.89M158.9,286.89L158.9,292.57M168.63,288.78L168.23,289.59M168.23,289.59L167.42,290.13M167.42,290.13L166.2,290.4M166.2,290.4L165.79,290.4M165.79,290.4L164.58,290.13M164.58,290.13L163.77,289.59M163.77,289.59L163.36,288.78M163.36,288.78L163.36,288.51M163.36,288.51L163.77,287.7M163.77,287.7L164.58,287.16M164.58,287.16L165.79,286.89M165.79,286.89L166.2,286.89M166.2,286.89L167.42,287.16M167.42,287.16L168.23,287.7M168.23,287.7L168.63,288.78M168.63,288.78L168.63,290.13M168.63,290.13L168.23,291.49M168.23,291.49L167.42,292.3M167.42,292.3L166.2,292.57M166.2,292.57L165.39,292.57M165.39,292.57L164.17,292.3M164.17,292.3L163.77,291.76\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_54\"></path><path d=\"M123.1,288.24L123.1,287.97M123.1,287.97L123.5,287.43M123.5,287.43L123.91,287.16M123.91,287.16L124.72,286.89M124.72,286.89L126.34,286.89M126.34,286.89L127.15,287.16M127.15,287.16L127.56,287.43M127.56,287.43L127.96,287.97M127.96,287.97L127.96,288.51M127.96,288.51L127.56,289.05M127.56,289.05L126.75,289.86M126.75,289.86L122.69,292.57M122.69,292.57L128.37,292.57M133.23,286.89L132.02,287.16M132.02,287.16L131.2,287.97M131.2,287.97L130.8,289.32M130.8,289.32L130.8,290.13M130.8,290.13L131.2,291.49M131.2,291.49L132.02,292.3M132.02,292.3L133.23,292.57M133.23,292.57L134.04,292.57M134.04,292.57L135.26,292.3M135.26,292.3L136.07,291.49M136.07,291.49L136.47,290.13M136.47,290.13L136.47,289.32M136.47,289.32L136.07,287.97M136.07,287.97L135.26,287.16M135.26,287.16L134.04,286.89M134.04,286.89L133.23,286.89\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_55\"></path><path d=\"M88.91,288.24L88.91,287.97M88.91,287.97L89.32,287.43M89.32,287.43L89.72,287.16M89.72,287.16L90.53,286.89M90.53,286.89L92.16,286.89M92.16,286.89L92.97,287.16M92.97,287.16L93.37,287.43M93.37,287.43L93.78,287.97M93.78,287.97L93.78,288.51M93.78,288.51L93.37,289.05M93.37,289.05L92.56,289.86M92.56,289.86L88.51,292.57M88.51,292.57L94.18,292.57M96.62,287.97L97.43,287.7M97.43,287.7L98.64,286.89M98.64,286.89L98.64,292.57\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_56\"></path><path d=\"M54.73,288.24L54.73,287.97M54.73,287.97L55.13,287.43M55.13,287.43L55.54,287.16M55.54,287.16L56.35,286.89M56.35,286.89L57.97,286.89M57.97,286.89L58.78,287.16M58.78,287.16L59.19,287.43M59.19,287.43L59.59,287.97M59.59,287.97L59.59,288.51M59.59,288.51L59.19,289.05M59.19,289.05L58.38,289.86M58.38,289.86L54.32,292.57M54.32,292.57L60,292.57M62.84,288.24L62.84,287.97M62.84,287.97L63.24,287.43M63.24,287.43L63.65,287.16M63.65,287.16L64.46,286.89M64.46,286.89L66.08,286.89M66.08,286.89L66.89,287.16M66.89,287.16L67.3,287.43M67.3,287.43L67.7,287.97M67.7,287.97L67.7,288.51M67.7,288.51L67.3,289.05M67.3,289.05L66.49,289.86M66.49,289.86L62.43,292.57M62.43,292.57L68.11,292.57\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_57\"></path><path d=\"M17.61,288.24L17.61,287.97M17.61,287.97L18.01,287.43M18.01,287.43L18.42,287.16M18.42,287.16L19.23,286.89M19.23,286.89L20.85,286.89M20.85,286.89L21.66,287.16M21.66,287.16L22.06,287.43M22.06,287.43L22.47,287.97M22.47,287.97L22.47,288.51M22.47,288.51L22.06,289.05M22.06,289.05L21.25,289.86M21.25,289.86L17.2,292.57M17.2,292.57L22.88,292.57M26.12,286.89L30.58,286.89M30.58,286.89L28.15,289.05M28.15,289.05L29.36,289.05M29.36,289.05L30.17,289.32M30.17,289.32L30.58,289.59M30.58,289.59L30.98,290.4M30.98,290.4L30.98,290.95M30.98,290.95L30.58,291.76M30.58,291.76L29.77,292.3M29.77,292.3L28.55,292.57M28.55,292.57L27.33,292.57M27.33,292.57L26.12,292.3M26.12,292.3L25.71,292.03M25.71,292.03L25.31,291.49\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_58\"></path><path d=\"M13.28,290.4L13.47,288.42M13.47,288.42L14.02,286.52M14.02,286.52L14.93,284.75M14.93,284.75L16.16,283.19M16.16,283.19L17.66,281.89M17.66,281.89L19.38,280.9M19.38,280.9L21.25,280.25M21.25,280.25L23.22,279.97M23.22,279.97L25.2,280.06M25.2,280.06L27.13,280.53M27.13,280.53L28.93,281.36M28.93,281.36L30.55,282.51M30.55,282.51L31.92,283.94M31.92,283.94L32.99,285.61M32.99,285.61L33.73,287.46M33.73,287.46L34.11,289.4M34.11,289.4L34.11,291.39M34.11,291.39L33.73,293.34M33.73,293.34L32.99,295.18M32.99,295.18L31.92,296.85M31.92,296.85L30.55,298.29M30.55,298.29L28.93,299.44M28.93,299.44L27.13,300.26M27.13,300.26L25.2,300.73M25.2,300.73L23.22,300.82M23.22,300.82L21.25,300.54M21.25,300.54L19.38,299.89M19.38,299.89L17.66,298.9M17.66,298.9L16.16,297.6M16.16,297.6L14.93,296.04M14.93,296.04L14.02,294.28M14.02,294.28L13.47,292.37M13.47,292.37L13.28,290.4\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_59\"></path><path d=\"M49.23,290.16L49.42,288.18M49.42,288.18L49.98,286.28M49.98,286.28L50.89,284.52M50.89,284.52L52.12,282.96M52.12,282.96L53.62,281.66M53.62,281.66L55.34,280.66M55.34,280.66L57.21,280.01M57.21,280.01L59.18,279.73M59.18,279.73L61.16,279.83M61.16,279.83L63.09,280.29M63.09,280.29L64.89,281.12M64.89,281.12L66.51,282.27M66.51,282.27L67.88,283.71M67.88,283.71L68.95,285.38M68.95,285.38L69.69,287.22M69.69,287.22L70.06,289.17M70.06,289.17L70.06,291.15M70.06,291.15L69.69,293.1M69.69,293.1L68.95,294.94M68.95,294.94L67.88,296.61M67.88,296.61L66.51,298.05M66.51,298.05L64.89,299.2M64.89,299.2L63.09,300.02M63.09,300.02L61.16,300.49M61.16,300.49L59.18,300.59M59.18,300.59L57.21,300.3M57.21,300.3L55.34,299.65M55.34,299.65L53.62,298.66M53.62,298.66L52.12,297.36M52.12,297.36L50.89,295.8M50.89,295.8L49.98,294.04M49.98,294.04L49.42,292.13M49.42,292.13L49.23,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_60\"></path><path d=\"M83.42,290.16L83.61,288.18M83.61,288.18L84.16,286.28M84.16,286.28L85.07,284.52M85.07,284.52L86.3,282.96M86.3,282.96L87.8,281.66M87.8,281.66L89.52,280.66M89.52,280.66L91.39,280.01M91.39,280.01L93.36,279.73M93.36,279.73L95.34,279.83M95.34,279.83L97.27,280.29M97.27,280.29L99.08,281.12M99.08,281.12L100.69,282.27M100.69,282.27L102.06,283.71M102.06,283.71L103.13,285.38M103.13,285.38L103.87,287.22M103.87,287.22L104.25,289.17M104.25,289.17L104.25,291.15M104.25,291.15L103.87,293.1M103.87,293.1L103.13,294.94M103.13,294.94L102.06,296.61M102.06,296.61L100.69,298.05M100.69,298.05L99.08,299.2M99.08,299.2L97.27,300.02M97.27,300.02L95.34,300.49M95.34,300.49L93.36,300.59M93.36,300.59L91.39,300.3M91.39,300.3L89.52,299.65M89.52,299.65L87.8,298.66M87.8,298.66L86.3,297.36M86.3,297.36L85.07,295.8M85.07,295.8L84.16,294.04M84.16,294.04L83.61,292.13M83.61,292.13L83.42,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_61\"></path><path d=\"M117.6,290.16L117.79,288.18M117.79,288.18L118.35,286.28M118.35,286.28L119.26,284.52M119.26,284.52L120.48,282.96M120.48,282.96L121.98,281.66M121.98,281.66L123.7,280.66M123.7,280.66L125.58,280.01M125.58,280.01L127.54,279.73M127.54,279.73L129.53,279.83M129.53,279.83L131.45,280.29M131.45,280.29L133.26,281.12M133.26,281.12L134.88,282.27M134.88,282.27L136.25,283.71M136.25,283.71L137.32,285.38M137.32,285.38L138.06,287.22M138.06,287.22L138.43,289.17M138.43,289.17L138.43,291.15M138.43,291.15L138.06,293.1M138.06,293.1L137.32,294.94M137.32,294.94L136.25,296.61M136.25,296.61L134.88,298.05M134.88,298.05L133.26,299.2M133.26,299.2L131.45,300.02M131.45,300.02L129.53,300.49M129.53,300.49L127.54,300.59M127.54,300.59L125.58,300.3M125.58,300.3L123.7,299.65M123.7,299.65L121.98,298.66M121.98,298.66L120.48,297.36M120.48,297.36L119.26,295.8M119.26,295.8L118.35,294.04M118.35,294.04L117.79,292.13M117.79,292.13L117.6,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_62\"></path><path d=\"M151.78,290.16L151.97,288.18M151.97,288.18L152.53,286.28M152.53,286.28L153.44,284.52M153.44,284.52L154.67,282.96M154.67,282.96L156.17,281.66M156.17,281.66L157.89,280.66M157.89,280.66L159.76,280.01M159.76,280.01L161.73,279.73M161.73,279.73L163.71,279.83M163.71,279.83L165.64,280.29M165.64,280.29L167.44,281.12M167.44,281.12L169.06,282.27M169.06,282.27L170.43,283.71M170.43,283.71L171.5,285.38M171.5,285.38L172.24,287.22M172.24,287.22L172.62,289.17M172.62,289.17L172.62,291.15M172.62,291.15L172.24,293.1M172.24,293.1L171.5,294.94M171.5,294.94L170.43,296.61M170.43,296.61L169.06,298.05M169.06,298.05L167.44,299.2M167.44,299.2L165.64,300.02M165.64,300.02L163.71,300.49M163.71,300.49L161.73,300.59M161.73,300.59L159.76,300.3M159.76,300.3L157.89,299.65M157.89,299.65L156.17,298.66M156.17,298.66L154.67,297.36M154.67,297.36L153.44,295.8M153.44,295.8L152.53,294.04M152.53,294.04L151.97,292.13M151.97,292.13L151.78,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_63\"></path><path d=\"M185.97,290.16L186.16,288.18M186.16,288.18L186.72,286.28M186.72,286.28L187.63,284.52M187.63,284.52L188.85,282.96M188.85,282.96L190.35,281.66M190.35,281.66L192.07,280.66M192.07,280.66L193.95,280.01M193.95,280.01L195.91,279.73M195.91,279.73L197.89,279.83M197.89,279.83L199.82,280.29M199.82,280.29L201.63,281.12M201.63,281.12L203.24,282.27M203.24,282.27L204.61,283.71M204.61,283.71L205.69,285.38M205.69,285.38L206.42,287.22M206.42,287.22L206.8,289.17M206.8,289.17L206.8,291.15M206.8,291.15L206.42,293.1M206.42,293.1L205.69,294.94M205.69,294.94L204.61,296.61M204.61,296.61L203.24,298.05M203.24,298.05L201.63,299.2M201.63,299.2L199.82,300.02M199.82,300.02L197.89,300.49M197.89,300.49L195.91,300.59M195.91,300.59L193.95,300.3M193.95,300.3L192.07,299.65M192.07,299.65L190.35,298.66M190.35,298.66L188.85,297.36M188.85,297.36L187.63,295.8M187.63,295.8L186.72,294.04M186.72,294.04L186.16,292.13M186.16,292.13L185.97,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_64\"></path><path d=\"M219.06,290.4L219.25,288.42M219.25,288.42L219.8,286.52M219.8,286.52L220.71,284.75M220.71,284.75L221.94,283.19M221.94,283.19L223.44,281.89M223.44,281.89L225.16,280.9M225.16,280.9L227.03,280.25M227.03,280.25L229,279.97M229,279.97L230.98,280.06M230.98,280.06L232.91,280.53M232.91,280.53L234.72,281.36M234.72,281.36L236.33,282.51M236.33,282.51L237.7,283.94M237.7,283.94L238.77,285.61M238.77,285.61L239.51,287.46M239.51,287.46L239.89,289.4M239.89,289.4L239.89,291.39M239.89,291.39L239.51,293.34M239.51,293.34L238.77,295.18M238.77,295.18L237.7,296.85M237.7,296.85L236.33,298.29M236.33,298.29L234.72,299.44M234.72,299.44L232.91,300.26M232.91,300.26L230.98,300.73M230.98,300.73L229,300.82M229,300.82L227.03,300.54M227.03,300.54L225.16,299.89M225.16,299.89L223.44,298.9M223.44,298.9L221.94,297.6M221.94,297.6L220.71,296.04M220.71,296.04L219.8,294.28M219.8,294.28L219.25,292.37M219.25,292.37L219.06,290.4\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_65\"></path><path d=\"M255.01,290.16L255.2,288.18M255.2,288.18L255.76,286.28M255.76,286.28L256.67,284.52M256.67,284.52L257.9,282.96M257.9,282.96L259.4,281.66M259.4,281.66L261.12,280.66M261.12,280.66L262.99,280.01M262.99,280.01L264.96,279.73M264.96,279.73L266.94,279.83M266.94,279.83L268.87,280.29M268.87,280.29L270.67,281.12M270.67,281.12L272.29,282.27M272.29,282.27L273.66,283.71M273.66,283.71L274.73,285.38M274.73,285.38L275.47,287.22M275.47,287.22L275.84,289.17M275.84,289.17L275.84,291.15M275.84,291.15L275.47,293.1M275.47,293.1L274.73,294.94M274.73,294.94L273.66,296.61M273.66,296.61L272.29,298.05M272.29,298.05L270.67,299.2M270.67,299.2L268.87,300.02M268.87,300.02L266.94,300.49M266.94,300.49L264.96,300.59M264.96,300.59L262.99,300.3M262.99,300.3L261.12,299.65M261.12,299.65L259.4,298.66M259.4,298.66L257.9,297.36M257.9,297.36L256.67,295.8M256.67,295.8L255.76,294.04M255.76,294.04L255.2,292.13M255.2,292.13L255.01,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_66\"></path><path d=\"M289.2,290.16L289.39,288.18M289.39,288.18L289.94,286.28M289.94,286.28L290.85,284.52M290.85,284.52L292.08,282.96M292.08,282.96L293.58,281.66M293.58,281.66L295.3,280.66M295.3,280.66L297.17,280.01M297.17,280.01L299.14,279.73M299.14,279.73L301.12,279.83M301.12,279.83L303.05,280.29M303.05,280.29L304.86,281.12M304.86,281.12L306.47,282.27M306.47,282.27L307.84,283.71M307.84,283.71L308.91,285.38M308.91,285.38L309.65,287.22M309.65,287.22L310.03,289.17M310.03,289.17L310.03,291.15M310.03,291.15L309.65,293.1M309.65,293.1L308.91,294.94M308.91,294.94L307.84,296.61M307.84,296.61L306.47,298.05M306.47,298.05L304.86,299.2M304.86,299.2L303.05,300.02M303.05,300.02L301.12,300.49M301.12,300.49L299.14,300.59M299.14,300.59L297.17,300.3M297.17,300.3L295.3,299.65M295.3,299.65L293.58,298.66M293.58,298.66L292.08,297.36M292.08,297.36L290.85,295.8M290.85,295.8L289.94,294.04M289.94,294.04L289.39,292.13M289.39,292.13L289.2,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_67\"></path><path d=\"M323.38,290.16L323.57,288.18M323.57,288.18L324.13,286.28M324.13,286.28L325.04,284.52M325.04,284.52L326.26,282.96M326.26,282.96L327.76,281.66M327.76,281.66L329.48,280.66M329.48,280.66L331.36,280.01M331.36,280.01L333.32,279.73M333.32,279.73L335.31,279.83M335.31,279.83L337.23,280.29M337.23,280.29L339.04,281.12M339.04,281.12L340.66,282.27M340.66,282.27L342.03,283.71M342.03,283.71L343.1,285.38M343.1,285.38L343.84,287.22M343.84,287.22L344.21,289.17M344.21,289.17L344.21,291.15M344.21,291.15L343.84,293.1M343.84,293.1L343.1,294.94M343.1,294.94L342.03,296.61M342.03,296.61L340.66,298.05M340.66,298.05L339.04,299.2M339.04,299.2L337.23,300.02M337.23,300.02L335.31,300.49M335.31,300.49L333.32,300.59M333.32,300.59L331.36,300.3M331.36,300.3L329.48,299.65M329.48,299.65L327.76,298.66M327.76,298.66L326.26,297.36M326.26,297.36L325.04,295.8M325.04,295.8L324.13,294.04M324.13,294.04L323.57,292.13M323.57,292.13L323.38,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_68\"></path><path d=\"M357.56,290.16L357.75,288.18M357.75,288.18L358.31,286.28M358.31,286.28L359.22,284.52M359.22,284.52L360.45,282.96M360.45,282.96L361.95,281.66M361.95,281.66L363.67,280.66M363.67,280.66L365.54,280.01M365.54,280.01L367.51,279.73M367.51,279.73L369.49,279.83M369.49,279.83L371.42,280.29M371.42,280.29L373.22,281.12M373.22,281.12L374.84,282.27M374.84,282.27L376.21,283.71M376.21,283.71L377.28,285.38M377.28,285.38L378.02,287.22M378.02,287.22L378.4,289.17M378.4,289.17L378.4,291.15M378.4,291.15L378.02,293.1M378.02,293.1L377.28,294.94M377.28,294.94L376.21,296.61M376.21,296.61L374.84,298.05M374.84,298.05L373.22,299.2M373.22,299.2L371.42,300.02M371.42,300.02L369.49,300.49M369.49,300.49L367.51,300.59M367.51,300.59L365.54,300.3M365.54,300.3L363.67,299.65M363.67,299.65L361.95,298.66M361.95,298.66L360.45,297.36M360.45,297.36L359.22,295.8M359.22,295.8L358.31,294.04M358.31,294.04L357.75,292.13M357.75,292.13L357.56,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_69\"></path><path d=\"M391.75,290.16L391.94,288.18M391.94,288.18L392.5,286.28M392.5,286.28L393.41,284.52M393.41,284.52L394.63,282.96M394.63,282.96L396.13,281.66M396.13,281.66L397.85,280.66M397.85,280.66L399.73,280.01M399.73,280.01L401.69,279.73M401.69,279.73L403.67,279.83M403.67,279.83L405.6,280.29M405.6,280.29L407.41,281.12M407.41,281.12L409.02,282.27M409.02,282.27L410.39,283.71M410.39,283.71L411.47,285.38M411.47,285.38L412.2,287.22M412.2,287.22L412.58,289.17M412.58,289.17L412.58,291.15M412.58,291.15L412.2,293.1M412.2,293.1L411.47,294.94M411.47,294.94L410.39,296.61M410.39,296.61L409.02,298.05M409.02,298.05L407.41,299.2M407.41,299.2L405.6,300.02M405.6,300.02L403.67,300.49M403.67,300.49L401.69,300.59M401.69,300.59L399.73,300.3M399.73,300.3L397.85,299.65M397.85,299.65L396.13,298.66M396.13,298.66L394.63,297.36M394.63,297.36L393.41,295.8M393.41,295.8L392.5,294.04M392.5,294.04L391.94,292.13M391.94,292.13L391.75,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_70\"></path><path d=\"M424.16,290.4L424.35,288.42M424.35,288.42L424.91,286.52M424.91,286.52L425.82,284.75M425.82,284.75L427.04,283.19M427.04,283.19L428.54,281.89M428.54,281.89L430.26,280.9M430.26,280.9L432.14,280.25M432.14,280.25L434.1,279.97M434.1,279.97L436.08,280.06M436.08,280.06L438.01,280.53M438.01,280.53L439.82,281.36M439.82,281.36L441.43,282.51M441.43,282.51L442.8,283.94M442.8,283.94L443.88,285.61M443.88,285.61L444.61,287.46M444.61,287.46L444.99,289.4M444.99,289.4L444.99,291.39M444.99,291.39L444.61,293.34M444.61,293.34L443.88,295.18M443.88,295.18L442.8,296.85M442.8,296.85L441.43,298.29M441.43,298.29L439.82,299.44M439.82,299.44L438.01,300.26M438.01,300.26L436.08,300.73M436.08,300.73L434.1,300.82M434.1,300.82L432.14,300.54M432.14,300.54L430.26,299.89M430.26,299.89L428.54,298.9M428.54,298.9L427.04,297.6M427.04,297.6L425.82,296.04M425.82,296.04L424.91,294.28M424.91,294.28L424.35,292.37M424.35,292.37L424.16,290.4\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_71\"></path><path d=\"M460.12,290.16L460.3,288.18M460.3,288.18L460.86,286.28M460.86,286.28L461.77,284.52M461.77,284.52L463,282.96M463,282.96L464.5,281.66M464.5,281.66L466.22,280.66M466.22,280.66L468.09,280.01M468.09,280.01L470.06,279.73M470.06,279.73L472.04,279.83M472.04,279.83L473.97,280.29M473.97,280.29L475.77,281.12M475.77,281.12L477.39,282.27M477.39,282.27L478.76,283.71M478.76,283.71L479.83,285.38M479.83,285.38L480.57,287.22M480.57,287.22L480.95,289.17M480.95,289.17L480.95,291.15M480.95,291.15L480.57,293.1M480.57,293.1L479.83,294.94M479.83,294.94L478.76,296.61M478.76,296.61L477.39,298.05M477.39,298.05L475.77,299.2M475.77,299.2L473.97,300.02M473.97,300.02L472.04,300.49M472.04,300.49L470.06,300.59M470.06,300.59L468.09,300.3M468.09,300.3L466.22,299.65M466.22,299.65L464.5,298.66M464.5,298.66L463,297.36M463,297.36L461.77,295.8M461.77,295.8L460.86,294.04M460.86,294.04L460.3,292.13M460.3,292.13L460.12,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_72\"></path><path d=\"M494.3,290.16L494.49,288.18M494.49,288.18L495.05,286.28M495.05,286.28L495.96,284.52M495.96,284.52L497.18,282.96M497.18,282.96L498.68,281.66M498.68,281.66L500.4,280.66M500.4,280.66L502.28,280.01M502.28,280.01L504.24,279.73M504.24,279.73L506.22,279.83M506.22,279.83L508.15,280.29M508.15,280.29L509.96,281.12M509.96,281.12L511.57,282.27M511.57,282.27L512.94,283.71M512.94,283.71L514.02,285.38M514.02,285.38L514.75,287.22M514.75,287.22L515.13,289.17M515.13,289.17L515.13,291.15M515.13,291.15L514.75,293.1M514.75,293.1L514.02,294.94M514.02,294.94L512.94,296.61M512.94,296.61L511.57,298.05M511.57,298.05L509.96,299.2M509.96,299.2L508.15,300.02M508.15,300.02L506.22,300.49M506.22,300.49L504.24,300.59M504.24,300.59L502.28,300.3M502.28,300.3L500.4,299.65M500.4,299.65L498.68,298.66M498.68,298.66L497.18,297.36M497.18,297.36L495.96,295.8M495.96,295.8L495.05,294.04M495.05,294.04L494.49,292.13M494.49,292.13L494.3,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_73\"></path><path d=\"M528.48,290.16L528.67,288.18M528.67,288.18L529.23,286.28M529.23,286.28L530.14,284.52M530.14,284.52L531.37,282.96M531.37,282.96L532.87,281.66M532.87,281.66L534.59,280.66M534.59,280.66L536.46,280.01M536.46,280.01L538.43,279.73M538.43,279.73L540.41,279.83M540.41,279.83L542.34,280.29M542.34,280.29L544.14,281.12M544.14,281.12L545.76,282.27M545.76,282.27L547.13,283.71M547.13,283.71L548.2,285.38M548.2,285.38L548.94,287.22M548.94,287.22L549.31,289.17M549.31,289.17L549.31,291.15M549.31,291.15L548.94,293.1M548.94,293.1L548.2,294.94M548.2,294.94L547.13,296.61M547.13,296.61L545.76,298.05M545.76,298.05L544.14,299.2M544.14,299.2L542.34,300.02M542.34,300.02L540.41,300.49M540.41,300.49L538.43,300.59M538.43,300.59L536.46,300.3M536.46,300.3L534.59,299.65M534.59,299.65L532.87,298.66M532.87,298.66L531.37,297.36M531.37,297.36L530.14,295.8M530.14,295.8L529.23,294.04M529.23,294.04L528.67,292.13M528.67,292.13L528.48,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_74\"></path><path d=\"M562.67,290.16L562.86,288.18M562.86,288.18L563.42,286.28M563.42,286.28L564.32,284.52M564.32,284.52L565.55,282.96M565.55,282.96L567.05,281.66M567.05,281.66L568.77,280.66M568.77,280.66L570.65,280.01M570.65,280.01L572.61,279.73M572.61,279.73L574.59,279.83M574.59,279.83L576.52,280.29M576.52,280.29L578.33,281.12M578.33,281.12L579.94,282.27M579.94,282.27L581.31,283.71M581.31,283.71L582.39,285.38M582.39,285.38L583.12,287.22M583.12,287.22L583.5,289.17M583.5,289.17L583.5,291.15M583.5,291.15L583.12,293.1M583.12,293.1L582.39,294.94M582.39,294.94L581.31,296.61M581.31,296.61L579.94,298.05M579.94,298.05L578.33,299.2M578.33,299.2L576.52,300.02M576.52,300.02L574.59,300.49M574.59,300.49L572.61,300.59M572.61,300.59L570.65,300.3M570.65,300.3L568.77,299.65M568.77,299.65L567.05,298.66M567.05,298.66L565.55,297.36M565.55,297.36L564.32,295.8M564.32,295.8L563.42,294.04M563.42,294.04L562.86,292.13M562.86,292.13L562.67,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_75\"></path><path d=\"M596.85,290.16L597.04,288.18M597.04,288.18L597.6,286.28M597.6,286.28L598.51,284.52M598.51,284.52L599.74,282.96M599.74,282.96L601.24,281.66M601.24,281.66L602.95,280.66M602.95,280.66L604.83,280.01M604.83,280.01L606.79,279.73M606.79,279.73L608.78,279.83M608.78,279.83L610.7,280.29M610.7,280.29L612.51,281.12M612.51,281.12L614.13,282.27M614.13,282.27L615.5,283.71M615.5,283.71L616.57,285.38M616.57,285.38L617.31,287.22M617.31,287.22L617.68,289.17M617.68,289.17L617.68,291.15M617.68,291.15L617.31,293.1M617.31,293.1L616.57,294.94M616.57,294.94L615.5,296.61M615.5,296.61L614.13,298.05M614.13,298.05L612.51,299.2M612.51,299.2L610.7,300.02M610.7,300.02L608.78,300.49M608.78,300.49L606.79,300.59M606.79,300.59L604.83,300.3M604.83,300.3L602.95,299.65M602.95,299.65L601.24,298.66M601.24,298.66L599.74,297.36M599.74,297.36L598.51,295.8M598.51,295.8L597.6,294.04M597.6,294.04L597.04,292.13M597.04,292.13L596.85,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_76\"></path><path d=\"M629.26,290.4L629.45,288.42M629.45,288.42L630.01,286.52M630.01,286.52L630.92,284.75M630.92,284.75L632.15,283.19M632.15,283.19L633.65,281.89M633.65,281.89L635.37,280.9M635.37,280.9L637.24,280.25M637.24,280.25L639.21,279.97M639.21,279.97L641.19,280.06M641.19,280.06L643.12,280.53M643.12,280.53L644.92,281.36M644.92,281.36L646.54,282.51M646.54,282.51L647.91,283.94M647.91,283.94L648.98,285.61M648.98,285.61L649.72,287.46M649.72,287.46L650.09,289.4M650.09,289.4L650.09,291.39M650.09,291.39L649.72,293.34M649.72,293.34L648.98,295.18M648.98,295.18L647.91,296.85M647.91,296.85L646.54,298.29M646.54,298.29L644.92,299.44M644.92,299.44L643.12,300.26M643.12,300.26L641.19,300.73M641.19,300.73L639.21,300.82M639.21,300.82L637.24,300.54M637.24,300.54L635.37,299.89M635.37,299.89L633.65,298.9M633.65,298.9L632.15,297.6M632.15,297.6L630.92,296.04M630.92,296.04L630.01,294.28M630.01,294.28L629.45,292.37M629.45,292.37L629.26,290.4\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_77\"></path><path d=\"M665.22,290.16L665.41,288.18M665.41,288.18L665.97,286.28M665.97,286.28L666.88,284.52M666.88,284.52L668.1,282.96M668.1,282.96L669.6,281.66M669.6,281.66L671.32,280.66M671.32,280.66L673.2,280.01M673.2,280.01L675.16,279.73M675.16,279.73L677.14,279.83M677.14,279.83L679.07,280.29M679.07,280.29L680.88,281.12M680.88,281.12L682.49,282.27M682.49,282.27L683.86,283.71M683.86,283.71L684.94,285.38M684.94,285.38L685.67,287.22M685.67,287.22L686.05,289.17M686.05,289.17L686.05,291.15M686.05,291.15L685.67,293.1M685.67,293.1L684.94,294.94M684.94,294.94L683.86,296.61M683.86,296.61L682.49,298.05M682.49,298.05L680.88,299.2M680.88,299.2L679.07,300.02M679.07,300.02L677.14,300.49M677.14,300.49L675.16,300.59M675.16,300.59L673.2,300.3M673.2,300.3L671.32,299.65M671.32,299.65L669.6,298.66M669.6,298.66L668.1,297.36M668.1,297.36L666.88,295.8M666.88,295.8L665.97,294.04M665.97,294.04L665.41,292.13M665.41,292.13L665.22,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_78\"></path><path d=\"M699.4,290.16L699.59,288.18M699.59,288.18L700.15,286.28M700.15,286.28L701.06,284.52M701.06,284.52L702.29,282.96M702.29,282.96L703.79,281.66M703.79,281.66L705.51,280.66M705.51,280.66L707.38,280.01M707.38,280.01L709.35,279.73M709.35,279.73L711.33,279.83M711.33,279.83L713.26,280.29M713.26,280.29L715.06,281.12M715.06,281.12L716.68,282.27M716.68,282.27L718.05,283.71M718.05,283.71L719.12,285.38M719.12,285.38L719.86,287.22M719.86,287.22L720.23,289.17M720.23,289.17L720.23,291.15M720.23,291.15L719.86,293.1M719.86,293.1L719.12,294.94M719.12,294.94L718.05,296.61M718.05,296.61L716.68,298.05M716.68,298.05L715.06,299.2M715.06,299.2L713.26,300.02M713.26,300.02L711.33,300.49M711.33,300.49L709.35,300.59M709.35,300.59L707.38,300.3M707.38,300.3L705.51,299.65M705.51,299.65L703.79,298.66M703.79,298.66L702.29,297.36M702.29,297.36L701.06,295.8M701.06,295.8L700.15,294.04M700.15,294.04L699.59,292.13M699.59,292.13L699.4,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_79\"></path><path d=\"M733.59,290.16L733.78,288.18M733.78,288.18L734.33,286.28M734.33,286.28L735.24,284.52M735.24,284.52L736.47,282.96M736.47,282.96L737.97,281.66M737.97,281.66L739.69,280.66M739.69,280.66L741.56,280.01M741.56,280.01L743.53,279.73M743.53,279.73L745.51,279.83M745.51,279.83L747.44,280.29M747.44,280.29L749.25,281.12M749.25,281.12L750.86,282.27M750.86,282.27L752.23,283.71M752.23,283.71L753.3,285.38M753.3,285.38L754.04,287.22M754.04,287.22L754.42,289.17M754.42,289.17L754.42,291.15M754.42,291.15L754.04,293.1M754.04,293.1L753.3,294.94M753.3,294.94L752.23,296.61M752.23,296.61L750.86,298.05M750.86,298.05L749.25,299.2M749.25,299.2L747.44,300.02M747.44,300.02L745.51,300.49M745.51,300.49L743.53,300.59M743.53,300.59L741.56,300.3M741.56,300.3L739.69,299.65M739.69,299.65L737.97,298.66M737.97,298.66L736.47,297.36M736.47,297.36L735.24,295.8M735.24,295.8L734.33,294.04M734.33,294.04L733.78,292.13M733.78,292.13L733.59,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_80\"></path><path d=\"M767.77,290.16L767.96,288.18M767.96,288.18L768.52,286.28M768.52,286.28L769.43,284.52M769.43,284.52L770.65,282.96M770.65,282.96L772.15,281.66M772.15,281.66L773.87,280.66M773.87,280.66L775.75,280.01M775.75,280.01L777.71,279.73M777.71,279.73L779.7,279.83M779.7,279.83L781.62,280.29M781.62,280.29L783.43,281.12M783.43,281.12L785.05,282.27M785.05,282.27L786.42,283.71M786.42,283.71L787.49,285.38M787.49,285.38L788.23,287.22M788.23,287.22L788.6,289.17M788.6,289.17L788.6,291.15M788.6,291.15L788.23,293.1M788.23,293.1L787.49,294.94M787.49,294.94L786.42,296.61M786.42,296.61L785.05,298.05M785.05,298.05L783.43,299.2M783.43,299.2L781.62,300.02M781.62,300.02L779.7,300.49M779.7,300.49L777.71,300.59M777.71,300.59L775.75,300.3M775.75,300.3L773.87,299.65M773.87,299.65L772.15,298.66M772.15,298.66L770.65,297.36M770.65,297.36L769.43,295.8M769.43,295.8L768.52,294.04M768.52,294.04L767.96,292.13M767.96,292.13L767.77,290.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_81\"></path><path d=\"M75.54,360.39L75.54,235.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_82\"></path><path d=\"M143.91,360.39L349.01,360.39\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_83\"></path><path d=\"M143.91,235.16L143.91,360.39\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_84\"></path><path d=\"M212.27,360.39L212.27,235.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_85\"></path><path d=\"M262.66,360.39L262.66,360.39\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_86\"></path><path d=\"M277.89,349.6L277.89,349.6\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_87\"></path><path d=\"M349.01,360.39L349.01,235.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_88\"></path><path d=\"M280.64,235.16L280.64,360.39\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_89\"></path><path d=\"M75.54,360.39L18.34,360.39\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_90\"></path><path d=\"M18.34,360.39L18.34,364.84\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_91\"></path><path d=\"M18.34,364.84L3.11,364.84\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_92\"></path><path d=\"M3.11,364.84L3.11,349.6\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_93\"></path><path d=\"M3.11,349.6L7.34,349.6\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_94\"></path><path d=\"M7.34,349.6L7.34,250.4\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_95\"></path><path d=\"M7.34,250.4L3.11,250.4\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_96\"></path><path d=\"M3.11,250.4L3.11,234.32\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_97\"></path><path d=\"M41.36,235.16L41.36,360.39\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_98\"></path><path d=\"M759.28,235.16L759.49,235.16L759.49,360.29L759.28,360.5L759.28,235.16z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_99\"></path><path d=\"M759.28,360.5L759.49,360.29L782.51,360.29L782.29,360.5L759.28,360.5z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_100\"></path><path d=\"M782.29,360.5L782.51,360.29L782.51,364.73L782.29,364.94L782.29,360.5z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_101\"></path><path d=\"M782.29,364.94L782.51,364.73L797.52,364.73L797.74,364.94L782.29,364.94z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_102\"></path><path d=\"M797.74,364.94L797.52,364.73L797.52,349.71L797.74,349.5L797.74,364.94z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_103\"></path><path d=\"M797.74,349.5L797.52,349.71L793.29,349.71L793.51,349.5L797.74,349.5z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_104\"></path><path d=\"M793.51,349.5L793.29,349.71L793.29,250.29L793.51,250.5L793.51,349.5z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_105\"></path><path d=\"M793.51,250.5L793.29,250.29L797.52,250.29L797.74,250.5L793.51,250.5z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_106\"></path><path d=\"M797.74,250.5L797.52,250.29L797.52,235.16L797.74,235.16L797.74,250.5z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_107\"></path><path d=\"M519.51,234.32L520.35,234.32L520.35,361.24L519.51,361.24L519.51,234.32z\" fill-rule=\"evenodd\" fill=\"black\" id=\"svg_108\"></path><path d=\"M246.46,360.39L246.46,235.16\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_109\"></path><path d=\"M349.01,360.39L759.39,360.39\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_110\"></path><path d=\"M797.63,235.16L797.63,234.32\" fill=\"none\" stroke=\"black\" stroke-width=\"0.5\" id=\"svg_111\"></path><rect fill=\"#FF0000\" stroke=\"#000000\" x=\"41.30000577419992\" y=\"233.49998757988232\" width=\"33.99999949336052\" height=\"127.99999809265142\" id=\"svg_112\" opacity=\"0.2\" transform=\"matrix(1 0 0 1 0 0)\"></rect><rect fill=\"#FF0000\" stroke=\"#000000\" opacity=\"0.2\" x=\"76.40001200084237\" y=\"234.99998724102642\" width=\"33.50000083920626\" height=\"125.49999812990433\" id=\"svg_113\"></rect><rect fill=\"#FF0000\" stroke=\"#000000\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" x=\"109.90001085549576\" y=\"234.4999913282425\" width=\"33.4999995008111\" height=\"126.49999549239884\" id=\"svg_114\" transform=\"matrix(1 0 0 1 0 0)\"></rect><rect fill=\"#FF0000\" stroke=\"#000000\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" x=\"143.99998596998384\" y=\"234.499987284927\" width=\"33.499999441206455\" height=\"125.99999821186071\" id=\"svg_115\"></rect><rect fill=\"#FF0000\" stroke=\"#000000\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" x=\"178.4999854404016\" y=\"235.4999860388443\" width=\"32.99999950826168\" height=\"124.49999933689837\" id=\"svg_116\"></rect><rect fill=\"#FF0000\" stroke=\"#000000\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" x=\"212.49998491257452\" y=\"234.99998665087713\" width=\"33.99999949336052\" height=\"125.49999884516005\" id=\"svg_117\"></rect><rect fill=\"#FF0000\" stroke=\"#000000\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" style=\"pointer-events:inherit\" x=\"281.9999838769438\" y=\"246.99998737871667\" width=\"0\" height=\"0\" id=\"svg_118\"></rect><rect fill=\"#FF0000\" stroke=\"#000000\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" style=\"pointer-events:inherit\" x=\"246.49998440593504\" y=\"233.99998757243173\" width=\"33.4999995008111\" height=\"125.99999812245375\" id=\"svg_119\"></rect><rect fill=\"#FF0000\" stroke=\"#000000\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" x=\"281.4999838843944\" y=\"234.49999482574555\" width=\"33.49999950081116\" height=\"126.49999066442265\" id=\"svg_120\"></rect><rect fill=\"#FF0000\" stroke=\"#000000\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" x=\"315.19999558925633\" y=\"234.999986348542\" width=\"33.49999950081116\" height=\"124.99999909102921\" id=\"svg_121\"></rect><rect fill=\"#FF0000\" stroke=\"#000000\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" x=\"349.6999950751663\" y=\"234.99998714108094\" width=\"32.99999950826168\" height=\"124.50000124613167\" id=\"svg_122\"></rect><rect fill=\"#FF0000\" stroke=\"#000000\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" x=\"383.69999346611934\" y=\"234.499987375166\" width=\"34.00000134110448\" height=\"126.49999811500314\" id=\"svg_123\" transform=\"matrix(1 0 0 1 0 0)\"></rect><rect fill=\"#FF0000\" stroke=\"#000000\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" x=\"417.69999406188737\" y=\"234.49998756498118\" width=\"32.99999950826168\" height=\"125.99999812245372\" id=\"svg_124\"></rect><rect fill=\"#FF0000\" stroke=\"#000000\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" x=\"451.19999356269847\" y=\"234.99998302379907\" width=\"34.49999948590994\" height=\"125.4999983687761\" id=\"svg_125\"></rect><rect fill=\"#FF0000\" stroke=\"#000000\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" x=\"486.9000052377581\" y=\"234.99998495130015\" width=\"31.999999523162785\" height=\"125.00000055134298\" id=\"svg_126\" transform=\"matrix(1 0 0 1 0 0)\"></rect><rect fill=\"#ff0000\" stroke=\"null\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" opacity=\"0.2\" x=\"520.4000025209542\" y=\"233.99998757243173\" width=\"33.000001415610285\" height=\"126.99999810755259\" id=\"svg_127\"></rect><rect fill=\"#ff0000\" stroke=\"null\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" opacity=\"0.2\" x=\"554.4000042319296\" y=\"234.99998343015955\" width=\"33.99999949336052\" height=\"125.5000012293458\" id=\"svg_128\"></rect><rect fill=\"#ff0000\" stroke=\"null\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" x=\"588.4000037252902\" y=\"234.999985656862\" width=\"33.99999949336063\" height=\"125.00000021817968\" id=\"svg_129\"></rect><rect fill=\"#ff0000\" stroke=\"null\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" x=\"622.2000520497553\" y=\"234.99998717755096\" width=\"33.4999995008111\" height=\"124.99999813735491\" id=\"svg_130\"></rect><rect fill=\"#ff0000\" stroke=\"null\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" x=\"657.2000852864088\" y=\"233.99998130870765\" width=\"33.49999851962701\" height=\"126.5000007674098\" id=\"svg_131\"></rect><rect fill=\"#ff0000\" stroke=\"null\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" style=\"pointer-events:inherit\" x=\"691.2000510215752\" y=\"233.49998757988232\" width=\"33.4999995008111\" height=\"126.99999810755259\" id=\"svg_132\"></rect><rect fill=\"#ff0000\" stroke=\"null\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" style=\"pointer-events:inherit\" x=\"724.7000505223863\" y=\"233.99998757243173\" width=\"33.99999949336063\" height=\"126.99999810755259\" id=\"svg_133\"></rect><path fill=\"#ff0000\" stroke=\"null\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" style=\"pointer-events:inherit\" d=\"M 758.99997676909 233.49998757988232 C 758.99997676909 233.49998757988232 759.9999767541889 359.9999856948855 759.9999767541889 359.9999856948855 C 759.9999767541889 359.9999856948855 780.9999764412646 360.4999856874349 780.9999764412646 360.4999856874349 C 780.9999764412646 360.4999856874349 781.499976433814 364.9999856203797 781 364.5 C 780.500023566186 364.0000143796203 796.999976202846 365.4999856129291 796.5 365 C 796.000023797154 364.5000143870709 797.9999761879449 349.9999858438971 797.5 349.5 C 797.0000238120551 349.0000141561029 792.9999762624507 349.9999858438971 792.9999762624507 349.9999858438971 C 792.9999762624507 349.9999858438971 793.9999762475495 250.49998732656258 793.5 250 C 793.0000237524505 249.50001267343742 797.9999761879449 249.99998733401316 797.5 249.5 C 797.0000238120551 249.00001266598684 797.9999761879449 233.99998757243173 797.5 233.5 C 797.0000238120551 233.00001242756827 758.99997676909 233.49998757988232 758.99997676909 233.49998757988232 z\" id=\"svg_134\"></path><path fill=\"#ff0000\" stroke=\"null\" stroke-dasharray=\"null\" stroke-linejoin=\"null\" stroke-linecap=\"null\" stroke-opacity=\"null\" fill-opacity=\"null\" opacity=\"0.2\" d=\"M 40.199999687075604 232.9999875873329 L 3 232.5 L 3 248.5 L 7 249 L 6.5 348 L 1.5 348.5 L 2 364.5 L 18 364 C 18 364 18.20000001490115 358.99998570978664 18.20000001490115 358.99998570978664 C 18.20000001490115 358.99998570978664 41.69999966472386 361.49998567253374 41.5 361 C 41.30000033527614 360.50001432746626 40.199999687075604 232.9999875873329 40.199999687075604 232.9999875873329 z\" id=\"svg_135\"></path></g></svg>"
+        },
+        {
+          "Id": "3",
+          "Name": "دلمون 1",
+          "Latitude": null,
+          "Longitude": null,
+          "Locations": "الرياض",
+          "ParentID": "3",
+          "AccountID": "0401001",
+          "IsMain": null,
+          "Floors": "1",
+          "IsCanceled": null,
+          "ClassId": null,
+          "ArticurtueImgSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:svg=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" width=\"800\" height=\"600\" version=\"1.1\" id=\"svgcontent\" x=\"800\" y=\"600\" viewBox=\"0 0 800 600\" overflow=\"visible\"><!-- Created with SVG-edit - https://github.com/SVG-Edit/svgedit--><defs><symbol xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" height=\"2245\" id=\"svg_1\" width=\"3179\"><g transform=\"translate(0.17,0)\" id=\"svg_3\"><g id=\"svg_4\"><path d=\"M430.99,1459.47L430.99,1494.51L430.99,1494.51L379.63,1494.51\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_6\"></path><path d=\"M427.79,1459.47L427.79,1491.31L427.79,1491.31L379.63,1491.31\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_9\"></path><path d=\"M344.75,1494.51L153.55,1494.51L153.55,1494.51L153.55,1216.11L153.55,1216.11L325.71,1183.31\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_10\"></path><path d=\"M344.75,1491.31L156.75,1491.31L156.75,1491.31L156.75,1218.83L156.75,1218.83L325.71,1186.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_14\"></path><path d=\"M344.59,1179.63L437.07,1162.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_17\"></path><path d=\"M344.59,1182.99L427.79,1167.15\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_22\"></path><path d=\"M432.75,1166.19L437.07,1165.39\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_25\"></path><path d=\"M455.95,1158.51L672.27,1117.23\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_30\"></path><path d=\"M455.95,1161.87L562.51,1141.55\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_31\"></path><path d=\"M565.87,1140.91L672.27,1120.59\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_32\"></path><path d=\"M690.83,1113.71L705.55,1110.99\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_33\"></path><path d=\"M725.55,1107.15L916.59,1070.83\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_34\"></path><path d=\"M725.55,1110.51L830.51,1090.51\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_35\"></path><path d=\"M833.87,1089.87L916.59,1074.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_36\"></path><path d=\"M933.71,1067.47L998.51,1055.15\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_37\"></path><path d=\"M933.71,1070.83L965.55,1064.75\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_38\"></path><path d=\"M968.91,1064.11L998.51,1058.51\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_39\"></path><path d=\"M1017.39,1051.47L1211.31,1014.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_40\"></path><path d=\"M1018.03,1054.83L1211.31,1018.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_41\"></path><path d=\"M1229.87,1011.15L1244.91,1008.27\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_42\"></path><path d=\"M1229.87,1014.51L1235.95,1013.23\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_43\"></path><path d=\"M1239.31,1012.59L1244.91,1011.63\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_44\"></path><path d=\"M1264.27,1004.59L1676.59,926.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_45\"></path><path d=\"M1264.27,1007.95L1676.59,929.39\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_46\"></path><path d=\"M1696.27,922.35L1794.03,903.63\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_47\"></path><path d=\"M1696.27,925.71L1778.35,910.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_48\"></path><path d=\"M1781.55,909.39L1794.03,906.99\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_49\"></path><path d=\"M1815.47,899.63L2019.31,860.75\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_50\"></path><path d=\"M1815.47,902.99L1913.71,884.27\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_51\"></path><path d=\"M1916.91,883.63L2019.31,864.11\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_52\"></path><path d=\"M2040.91,856.59L2059.95,853.07\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_53\"></path><path d=\"M2040.91,859.95L2050.35,858.19\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_54\"></path><path d=\"M2053.55,857.55L2059.95,856.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_55\"></path><path d=\"M2079.79,849.23L2292.43,808.75\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_56\"></path><path d=\"M2079.79,852.59L2184.91,832.59\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_57\"></path><path d=\"M2188.27,831.95L2292.43,812.11\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_58\"></path><path d=\"M2311.63,805.07L2325.23,802.51\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_59\"></path><path d=\"M2311.63,808.43L2318.99,806.99\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_60\"></path><path d=\"M2322.35,806.35L2325.23,805.87\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_61\"></path><path d=\"M2345.55,798.67L2559.95,757.87\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_62\"></path><path d=\"M2345.55,802.03L2451.47,781.87\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_63\"></path><path d=\"M2454.83,781.23L2559.95,761.23\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_64\"></path><path d=\"M2581.55,753.71L2596.11,750.99\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_65\"></path><path d=\"M2581.55,757.07L2588.59,755.79\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_66\"></path><path d=\"M2591.79,755.15L2596.11,754.35\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_67\"></path><path d=\"M2616.43,746.99L2810.51,710.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_68\"></path><path d=\"M2616.43,750.35L2725.71,729.55\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_69\"></path><path d=\"M2728.91,728.91L2810.51,713.39\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_70\"></path><path d=\"M2831.31,706.19L2870.19,698.67L2870.19,698.67L2870.19,1060.27L2870.19,1060.27L2981.23,1060.27L2981.23,1060.27L2981.23,1244.75L2981.23,1244.75L3005.55,1244.75L3005.55,1244.75L3005.55,1492.91L3005.55,1492.91L2815.79,1492.91\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_71\"></path><path d=\"M2831.31,709.55L2866.83,702.67L2866.83,702.67L2866.83,1063.63\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_72\"></path><path d=\"M2870.19,1063.63L2977.87,1063.63L2977.87,1063.63L2977.87,1244.75\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_73\"></path><path d=\"M2977.87,1247.95L3002.35,1247.95L3002.35,1247.95L3002.35,1489.55L3002.35,1489.55L2815.79,1489.55\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_74\"></path><path d=\"M2782.67,1492.91L2732.75,1492.91L2732.75,1492.91L2732.75,1460.43L2732.75,1460.43L2677.39,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_75\"></path><path d=\"M2782.67,1489.55L2735.95,1489.55L2735.95,1489.55L2735.95,1457.23L2735.95,1457.23L2728.91,1457.23\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_76\"></path><path d=\"M2725.71,1457.23L2677.39,1457.23\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_77\"></path><path d=\"M2645.23,1460.43L2539.63,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_78\"></path><path d=\"M2645.23,1457.23L2591.79,1457.23\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_79\"></path><path d=\"M2588.59,1457.23L2539.63,1457.23\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_80\"></path><path d=\"M2506.51,1460.43L2405.71,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_81\"></path><path d=\"M2506.51,1457.23L2454.83,1457.23\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_82\"></path><path d=\"M2451.47,1457.23L2405.71,1457.23\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_83\"></path><path d=\"M2372.59,1460.43L2271.63,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_84\"></path><path d=\"M2372.59,1457.23L2322.35,1457.23\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_85\"></path><path d=\"M2318.99,1457.23L2271.63,1457.23\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_86\"></path><path d=\"M2238.03,1460.43L2188.27,1460.43L2188.27,1460.43L2188.27,1494.35L2188.27,1494.35L2136.27,1494.35\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_87\"></path><path d=\"M2238.03,1457.23L2188.27,1457.23\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_88\"></path><path d=\"M2184.91,1457.23L2184.91,1491.15L2184.91,1491.15L2136.27,1491.15\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_89\"></path><path d=\"M2103.47,1494.35L2003.63,1494.35\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_90\"></path><path d=\"M2103.47,1491.15L2053.55,1491.15\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_91\"></path><path d=\"M2050.35,1491.15L2003.63,1491.15\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_92\"></path><path d=\"M1967.79,1494.35L1916.91,1494.35L1916.91,1494.35L1916.91,1442.67L1916.91,1442.67L1864.59,1442.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_93\"></path><path d=\"M1967.79,1491.15L1920.27,1491.15L1920.27,1491.15L1920.27,1439.31L1920.27,1439.31L1916.91,1439.31\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_94\"></path><path d=\"M1913.71,1439.31L1864.59,1439.31\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_95\"></path><path d=\"M1833.55,1442.67L1734.19,1442.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_96\"></path><path d=\"M1833.55,1439.31L1781.55,1439.31\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_97\"></path><path d=\"M1778.35,1439.31L1735.31,1439.31\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_98\"></path><path d=\"M1422.35,1442.67L1326.19,1442.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_99\"></path><path d=\"M1421.39,1439.31L1375.79,1439.31\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_100\"></path><path d=\"M1372.59,1439.31L1326.19,1439.31\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_101\"></path><path d=\"M1291.15,1442.67L1237.55,1442.67L1237.55,1442.67L1237.55,1494.03L1237.55,1494.03L1187.63,1494.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_102\"></path><path d=\"M1291.15,1439.31L1234.35,1439.31L1234.35,1439.31L1234.35,1490.67L1234.35,1490.67L1187.63,1490.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_103\"></path><path d=\"M1153.07,1494.03L1052.43,1494.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_104\"></path><path d=\"M1153.07,1490.67L1052.43,1490.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_105\"></path><path d=\"M1018.51,1494.03L967.31,1494.03L967.31,1494.03L967.31,1461.23L967.31,1461.23L918.35,1461.07\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_106\"></path><path d=\"M1018.51,1490.67L970.51,1490.67L970.51,1490.67L970.51,1457.87\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_107\"></path><path d=\"M967.31,1457.87L918.35,1457.71\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_108\"></path><path d=\"M884.43,1460.91L784.11,1460.59\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_109\"></path><path d=\"M884.43,1457.71L833.87,1457.55\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_110\"></path><path d=\"M830.51,1457.55L784.11,1457.39\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_111\"></path><path d=\"M750.67,1460.59L650.99,1460.27\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_112\"></path><path d=\"M750.67,1457.23L699.15,1457.07\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_113\"></path><path d=\"M695.79,1457.07L650.99,1456.91\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_114\"></path><path d=\"M618.03,1460.11L516.75,1459.79\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_115\"></path><path d=\"M618.03,1456.75L565.87,1456.59\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_116\"></path><path d=\"M562.51,1456.59L516.75,1456.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_117\"></path><path d=\"M482.35,1459.63L430.99,1459.47\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_118\"></path><path d=\"M482.35,1456.43L432.75,1456.27L432.75,1456.27L432.75,1166.19\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_119\"></path><path d=\"M427.79,1459.47L427.79,1167.15\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_120\"></path><path d=\"M565.87,1456.59L565.87,1140.91\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_121\"></path><path d=\"M562.51,1459.95L562.51,1459.95\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_122\"></path><path d=\"M562.51,1456.59L562.51,1141.55\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_123\"></path><path d=\"M699.15,1457.07L699.15,1115.47\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_124\"></path><path d=\"M695.79,1460.27L695.79,1460.27\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_125\"></path><path d=\"M695.79,1457.07L695.79,1116.11\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_126\"></path><path d=\"M1734.09,1442.63C1694.4,1412.85 1647.02,1395.07 1597.54,1391.38\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_127\"></path><path d=\"M1735.21,1439.28C1695.13,1409.46 1647.37,1391.67 1597.54,1388.01\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_128\"></path><path d=\"M1561.53,1391.21C1511.15,1394.46 1462.82,1412.33 1422.45,1442.63\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_129\"></path><path d=\"M1561.31,1387.85C1510.66,1391.13 1462.04,1408.99 1421.32,1439.28\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_130\"></path><path d=\"M327.95,1494.51L327.95,1528.75L327.95,1528.75L396.27,1528.75L396.27,1528.75L398.19,1528.75L398.19,1528.75L398.19,1494.51\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_131\"></path><path d=\"M335.63,1494.51L335.63,1509.07L335.63,1509.07L391.79,1509.07L391.79,1509.07L391.63,1494.51\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_132\"></path><path d=\"M533.23,1459.79L533.23,1494.35L533.23,1494.35L462.19,1494.35L462.19,1494.35L462.19,1459.63\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_133\"></path><path d=\"M526.83,1459.79L526.83,1474.35L526.83,1474.35L470.99,1474.35L470.99,1474.35L470.99,1459.63\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_134\"></path><path d=\"M667.63,1460.27L667.63,1494.03L667.63,1494.03L598.19,1494.03L598.19,1494.03L598.19,1460.11\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_135\"></path><path d=\"M661.87,1460.27L661.87,1473.55L661.87,1473.55L602.99,1473.55L602.99,1473.55L602.99,1460.11\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_136\"></path><path d=\"M804.11,1460.75L804.11,1494.03L804.11,1494.03L734.67,1494.03L734.67,1494.03L734.67,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_137\"></path><path d=\"M795.79,1460.59L795.79,1473.55L795.79,1473.55L739.47,1473.55L739.47,1473.55L739.47,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_138\"></path><path d=\"M937.07,1461.07L937.07,1494.03L937.07,1494.03L867.63,1494.03L867.63,1494.03L867.63,1460.11\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_139\"></path><path d=\"M928.75,1461.07L928.75,1473.55L928.75,1473.55L872.59,1473.55L872.59,1473.55L872.59,1460.11\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_140\"></path><path d=\"M1342.67,1442.67L1342.67,1478.35L1342.67,1478.35L1273.23,1478.35L1273.23,1478.35L1273.23,1442.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_141\"></path><path d=\"M1336.27,1442.67L1336.27,1456.91L1336.27,1456.91L1279.47,1456.91L1279.47,1456.91L1279.47,1442.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_142\"></path><path d=\"M1632.27,1396.27L1632.27,1428.43L1632.27,1428.43L1527.63,1428.43L1527.63,1428.43L1527.63,1395.63\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_143\"></path><path d=\"M1550.83,1392.11L1550.83,1406.67L1550.83,1406.67L1607.15,1406.67L1607.15,1406.67L1607.15,1392.27\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_144\"></path><path d=\"M1198.35,1494.03L1198.35,1509.39L1198.35,1509.39L1141.55,1509.39L1141.55,1509.39L1141.55,1494.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_145\"></path><path d=\"M1062.51,1494.03L1062.51,1508.75L1062.51,1508.75L1006.03,1508.75L1006.03,1508.75L1006.03,1494.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_146\"></path><path d=\"M1884.91,1442.67L1884.91,1478.67L1884.91,1478.67L1814.03,1478.67L1814.03,1478.67L1814.03,1442.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_147\"></path><path d=\"M1820.27,1442.67L1820.27,1456.75L1820.27,1456.75L1876.43,1456.75L1876.43,1456.75L1876.43,1442.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_148\"></path><path d=\"M2013.23,1494.35L2013.23,1507.79L2013.23,1507.79L1957.55,1507.79L1957.55,1507.79L1957.55,1494.35\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_149\"></path><path d=\"M2148.11,1494.35L2148.11,1507.95L2148.11,1507.95L2092.75,1507.95L2092.75,1507.95L2092.75,1494.35\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_150\"></path><path d=\"M2290.03,1460.43L2290.03,1496.11L2290.03,1496.11L2218.99,1496.11L2218.99,1496.11L2218.99,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_151\"></path><path d=\"M2282.35,1460.43L2282.35,1474.99L2282.35,1474.99L2226.03,1474.99L2226.03,1474.99L2226.03,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_152\"></path><path d=\"M2354.51,1460.43L2354.51,1496.11L2354.51,1496.11L2423.63,1496.11L2423.63,1496.11L2423.63,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_153\"></path><path d=\"M2361.71,1460.43L2361.71,1474.83L2361.71,1474.83L2417.07,1474.83L2417.07,1474.83L2417.07,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_154\"></path><path d=\"M2488.27,1460.43L2488.27,1494.99L2488.27,1494.99L2557.71,1494.99L2557.71,1494.99L2557.71,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_155\"></path><path d=\"M2494.19,1460.43L2494.19,1474.99L2494.19,1474.99L2551.31,1474.99L2551.31,1474.99L2551.31,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_156\"></path><path d=\"M2627.47,1460.43L2627.47,1495.47L2627.47,1495.47L2698.51,1495.47L2698.51,1495.47L2698.51,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_157\"></path><path d=\"M2633.07,1460.43L2633.07,1475.47L2633.07,1475.47L2690.35,1475.47L2690.35,1475.47L2690.35,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_158\"></path><path d=\"M2834.67,1492.91L2834.67,1530.03L2834.67,1530.03L2764.75,1530.03L2764.75,1530.03L2764.75,1492.91\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_159\"></path><path d=\"M2770.99,1492.91L2770.99,1508.91L2770.99,1508.91L2827.15,1508.91L2827.15,1508.91L2827.15,1492.91\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_160\"></path><path d=\"M2870.19,1063.63L2870.19,1244.59L2870.19,1244.59L2977.87,1244.75\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_161\"></path><path d=\"M2866.83,1060.27L2866.83,1247.79L2866.83,1247.79L2981.23,1247.95\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_162\"></path><path d=\"M2559.95,757.87L2559.95,761.23\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_163\"></path><path d=\"M2581.55,753.71L2581.55,757.07\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_164\"></path><path d=\"M325.71,1186.67L325.71,1183.31\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_165\"></path><path d=\"M344.59,1179.63L344.59,1182.99\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_166\"></path><path d=\"M437.07,1162.03L437.07,1165.39\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_167\"></path><path d=\"M455.95,1158.51L455.95,1161.87\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_168\"></path><path d=\"M344.75,1494.51L344.75,1491.31\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_169\"></path><path d=\"M379.63,1491.31L379.63,1494.51\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_170\"></path><path d=\"M482.35,1456.43L482.35,1459.63\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_171\"></path><path d=\"M516.75,1456.43L516.75,1459.79\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_172\"></path><path d=\"M618.03,1456.75L618.03,1460.11\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_173\"></path><path d=\"M650.99,1456.91L650.99,1460.27\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_174\"></path><path d=\"M750.67,1457.23L750.67,1460.59\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_175\"></path><path d=\"M884.43,1457.71L884.43,1460.91\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_176\"></path><path d=\"M784.11,1457.39L784.11,1460.59\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_177\"></path><path d=\"M918.35,1457.71L918.35,1461.07\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_178\"></path><path d=\"M1018.51,1490.67L1018.51,1494.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_179\"></path><path d=\"M1052.43,1490.67L1052.43,1494.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_180\"></path><path d=\"M1153.07,1490.67L1153.07,1494.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_181\"></path><path d=\"M1187.63,1490.67L1187.63,1494.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_182\"></path><path d=\"M1291.15,1439.31L1291.15,1442.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_183\"></path><path d=\"M1326.19,1439.31L1326.19,1442.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_184\"></path><path d=\"M1561.39,1387.95L1561.55,1391.15\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_185\"></path><path d=\"M1597.55,1388.11L1597.55,1391.31\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_186\"></path><path d=\"M2815.79,1489.55L2815.79,1492.91\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_187\"></path><path d=\"M2782.67,1489.55L2782.67,1492.91\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_188\"></path><path d=\"M2645.23,1457.23L2645.23,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_189\"></path><path d=\"M2677.39,1457.23L2677.39,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_190\"></path><path d=\"M2539.63,1457.23L2539.63,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_191\"></path><path d=\"M2506.51,1457.23L2506.51,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_192\"></path><path d=\"M2405.71,1457.23L2405.71,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_193\"></path><path d=\"M2372.59,1457.23L2372.59,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_194\"></path><path d=\"M2271.63,1457.23L2271.63,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_195\"></path><path d=\"M2238.03,1457.23L2238.03,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_196\"></path><path d=\"M2136.27,1491.15L2136.27,1494.35\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_197\"></path><path d=\"M2103.47,1491.15L2103.47,1494.35\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_198\"></path><path d=\"M1967.79,1491.15L1967.79,1494.35\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_199\"></path><path d=\"M2003.63,1491.15L2003.63,1494.35\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_200\"></path><path d=\"M1864.59,1439.31L1864.59,1442.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_201\"></path><path d=\"M1833.55,1439.31L1833.55,1442.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_202\"></path><path d=\"M833.87,1457.55L833.87,1089.87\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_203\"></path><path d=\"M830.51,1460.75L830.51,1460.75\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_204\"></path><path d=\"M830.51,1457.55L830.51,1090.51\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_205\"></path><path d=\"M970.51,1457.87L970.51,1064.11\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_206\"></path><path d=\"M965.55,1461.23L965.55,1461.23\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_207\"></path><path d=\"M967.31,1457.87L967.31,1064.75\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_208\"></path><path d=\"M1102.83,1494.03L1102.83,1038.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_209\"></path><path d=\"M1099.47,1494.03L1099.47,1039.31\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_210\"></path><path d=\"M1239.31,1442.67L1239.31,1012.59\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_211\"></path><path d=\"M1235.95,1442.67L1235.95,1013.23\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_212\"></path><path d=\"M1375.79,1442.67L1375.79,1442.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_213\"></path><path d=\"M1375.79,1439.31L1375.79,986.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_214\"></path><path d=\"M1372.59,1442.67L1372.59,1442.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_215\"></path><path d=\"M1372.59,1439.31L1372.59,987.31\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_216\"></path><path d=\"M1781.55,1442.67L1781.55,1442.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_217\"></path><path d=\"M1781.55,1439.31L1781.55,909.39\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_218\"></path><path d=\"M1778.35,1442.67L1778.35,1442.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_219\"></path><path d=\"M1778.35,1439.31L1778.35,910.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_220\"></path><path d=\"M1916.91,1442.67L1916.91,1442.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_221\"></path><path d=\"M1916.91,1439.31L1916.91,883.63\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_222\"></path><path d=\"M1913.71,1442.67L1913.71,1442.67\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_223\"></path><path d=\"M1913.71,1439.31L1913.71,884.27\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_224\"></path><path d=\"M2053.55,1494.35L2053.55,1494.35\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_225\"></path><path d=\"M2053.55,1491.15L2053.55,857.55\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_226\"></path><path d=\"M2050.35,1494.35L2050.35,1494.35\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_227\"></path><path d=\"M2050.35,1491.15L2050.35,858.19\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_228\"></path><path d=\"M2188.27,1457.23L2188.27,831.95\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_229\"></path><path d=\"M2184.91,1457.23L2184.91,832.59\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_230\"></path><path d=\"M2322.35,1457.23L2322.35,806.35\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_231\"></path><path d=\"M2318.99,1457.23L2318.99,806.99\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_232\"></path><path d=\"M2454.83,1457.23L2454.83,781.23\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_233\"></path><path d=\"M2451.47,1457.23L2451.47,781.87\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_234\"></path><path d=\"M2591.79,1460.43L2591.79,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_235\"></path><path d=\"M2591.79,1457.23L2591.79,755.15\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_236\"></path><path d=\"M2588.59,1460.43L2588.59,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_237\"></path><path d=\"M2588.59,1457.23L2588.59,755.79\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_238\"></path><path d=\"M2728.91,1460.43L2728.91,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_239\"></path><path d=\"M2728.91,1457.23L2728.91,728.91\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_240\"></path><path d=\"M2725.71,1460.43L2725.71,1460.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_241\"></path><path d=\"M2725.71,1457.23L2725.71,729.55\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_242\"></path><path d=\"M690.83,1117.07L695.79,1116.11\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_243\"></path><path d=\"M699.15,1115.47L705.55,1114.35\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_244\"></path><path d=\"M690.83,1113.71L690.83,1117.07\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_245\"></path><path d=\"M705.55,1110.99L705.55,1114.35\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_246\"></path><path d=\"M725.55,1107.15L725.55,1110.51\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_247\"></path><path d=\"M672.27,1117.23L672.27,1120.59\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_248\"></path><path d=\"M916.59,1070.83L916.59,1074.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_249\"></path><path d=\"M933.71,1067.47L933.71,1070.83\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_250\"></path><path d=\"M998.51,1055.15L998.51,1058.51\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_251\"></path><path d=\"M1211.31,1014.67L1211.31,1018.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_252\"></path><path d=\"M1229.87,1011.15L1229.87,1014.51\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_253\"></path><path d=\"M1244.91,1008.27L1244.91,1011.63\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_254\"></path><path d=\"M1264.27,1004.59L1264.27,1007.95\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_255\"></path><path d=\"M1676.59,926.03L1676.59,929.39\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_256\"></path><path d=\"M1696.27,922.35L1696.27,925.71\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_257\"></path><path d=\"M1794.03,903.63L1794.03,906.99\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_258\"></path><path d=\"M1815.47,899.63L1815.47,902.99\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_259\"></path><path d=\"M2019.31,860.75L2019.31,864.11\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_260\"></path><path d=\"M2040.91,856.59L2040.91,859.95\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_261\"></path><path d=\"M2059.95,853.07L2059.95,856.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_262\"></path><path d=\"M2079.79,849.23L2079.79,852.59\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_263\"></path><path d=\"M2292.43,808.75L2292.43,812.11\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_264\"></path><path d=\"M2311.63,805.07L2311.63,808.43\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_265\"></path><path d=\"M2325.23,802.51L2325.23,805.87\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_266\"></path><path d=\"M2345.55,798.67L2345.55,802.03\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_267\"></path><path d=\"M2810.51,710.03L2810.51,713.39\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_268\"></path><path d=\"M2831.31,706.19L2831.31,709.55\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_269\"></path><path d=\"M2616.43,746.99L2616.43,750.35\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_270\"></path><path d=\"M2596.11,750.99L2596.11,754.35\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000000\" stroke-miterlimit=\"13.33\" stroke-width=\"0.32\" id=\"svg_271\"></path></g></g></symbol></defs><g class=\"layer\" style=\"pointer-events:all\"><title style=\"pointer-events:inherit\">Layer 1</title><use id=\"svg_2\" transform=\"matrix(0.245622 0 0 0.241494 6.99429 -3.02278)\" x=\"0\" xlink:href=\"#svg_1\" y=\"0\" style=\"pointer-events:inherit\"></use><path d=\"M344.29,234.56L311.07,240.67C311.07,240.67 311.06,345.32 311.06,345.32C311.06,345.32 344.13,345.16 343.98,345.1C343.83,345.04 344.28,234.56 344.28,234.56L344.29,234.56z\" fill=\"#FF0000\" id=\"svg_5\" stroke=\"#000000\" style=\"pointer-events:inherit\"></path><path d=\"M432.42,344.84L430.06,343.35L426.9,341.45L422.63,339.23C422.63,339.23 415.81,336.45 415.81,336.45C415.81,336.45 412.17,335.18 412.02,335.12C411.87,335.06 404.73,333.6 404.58,333.54C404.43,333.48 399.66,332.97 399.52,332.91C399.37,332.85 394.92,332.66 394.77,332.59C394.62,332.53 390.17,332.81 390.02,332.75C389.87,332.69 382.89,333.92 382.74,333.86C382.59,333.8 374.66,335.82 374.66,335.82C374.66,335.82 365.96,339.46 365.81,339.4C365.66,339.34 358.99,343.42 358.85,343.36C358.7,343.3 356.31,345.32 356.31,345.32C356.31,345.32 344.28,345.32 344.14,345.26C343.99,345.2 343.34,235.2 344.61,235.29C345.89,235.38 345.55,235.04 345.55,235.04C345.55,235.04 349.98,233.62 354.42,232.92C358.86,232.22 370.07,229.98 369.93,229.91C369.78,229.85 386.53,226.65 386.39,226.59C386.24,226.53 403.78,223.17 403.64,223.11C403.49,223.05 442.87,216.21 442.72,216.15C442.57,216.09 443.97,215.9 443.83,215.83C443.68,215.77 446.59,344.82 444.78,345.1C443.87,345.24 444.15,345.2 443.92,345.14C443.68,345.08 442.94,345.01 439.98,345.11C434.06,345.29 432.43,344.85 432.43,344.85L432.42,344.84z\" fill=\"#FF0000\" id=\"svg_7\" stroke=\"#000000\" style=\"pointer-events:inherit\"></path><path d=\"M444.01,215.57L477.53,209.49L477.21,344.77L444.77,345.24L444,215.56L444.01,215.57z\" fill=\"#FF0000\" id=\"svg_8\" stroke=\"#000000\" style=\"pointer-events:inherit\"></path><path d=\"M477.46,357.66L485.45,357.75L503.01,357.91L510.92,357.91L510.76,351.26L510.44,290.34L510.91,227.21L510.91,203L477.68,209.01C477.68,209.01 477.52,344.19 477.45,344.67C477.38,345.15 478.18,344.9 478.31,345.09C478.43,345.28 478.1,347.91 477.85,351.16C477.73,352.78 477.63,354.4 477.56,355.62C477.49,356.83 477.45,357.64 477.45,357.64L477.46,357.66z\" fill=\"#FF0000\" id=\"svg_11\" stroke=\"#000000\" style=\"pointer-events:inherit\"></path><path d=\"M543.23,197.28L511,202.6L511.2,357.6L544.2,357.6L543.23,197.28z\" fill=\"#FF0000\" id=\"svg_12\" stroke=\"#000000\" style=\"pointer-events:inherit\"></path><path d=\"M576.83,190.68L543.2,196.8L544.4,349.8L576.8,350L576.83,190.68z\" fill=\"#FF0000\" id=\"svg_13\" stroke=\"#000000\" style=\"pointer-events:inherit\"></path><path d=\"M310.59,345.08L310.6,357.4L276.8,357.8L276.8,247.2L310.6,240.2L310.59,345.08z\" fill=\"#FF0000\" id=\"svg_15\" stroke=\"#000000\" style=\"pointer-events:inherit\"></path><path d=\"M276.03,246.48L244.4,253.2L244,357.2L276.4,357.2L276.03,246.48z\" fill=\"#FF0000\" id=\"svg_16\" stroke=\"#000000\" style=\"pointer-events:inherit\"></path><path d=\"M243.63,252.88L230,255.8L211.2,259.4L211,289.2L210.8,347.2C210.8,347.2 210.83,349.68 210.83,349.68C210.83,349.68 243.43,349.68 243.4,349.6C243.37,349.52 243.63,252.88 243.63,252.88z\" fill=\"#FF0000\" id=\"svg_18\" stroke=\"#000000\" style=\"pointer-events:inherit\"></path><path d=\"M210.83,258.88L178.2,265.6L178.2,286.2C178.2,286.2 178.23,298.48 178.23,298.68C178.23,298.88 178.03,319.68 178,319.6C177.97,319.52 178.03,348.28 178,348.2C177.97,348.12 177.63,349.88 177.6,349.8C177.57,349.72 210.43,350.48 210.43,350.08C210.43,349.68 210.83,258.88 210.83,258.88z\" fill=\"#FF0000\" id=\"svg_19\" stroke=\"#000000\" style=\"pointer-events:inherit\"></path><path d=\"M177.47,265.48C177.47,265.28 169.87,267.28 169.8,267.2C169.73,267.12 145.47,272.08 145.4,272C145.33,271.92 145.07,282.28 145,302.2C144.93,322.12 144.87,312.28 144.8,312.2C144.73,312.12 144.87,327.08 144.8,327C144.73,326.92 145.07,349.28 145,349.2C144.93,349.12 177.47,349.88 177.4,349.8C177.33,349.72 177.47,265.48 177.47,265.48z\" fill=\"#FF0000\" id=\"svg_20\" stroke=\"#000000\" style=\"pointer-events:inherit\"></path><path d=\"M144.67,271.88L127.8,274.8L112.8,278L112.8,305C112.8,305 113.07,330.88 113.07,330.88C113.07,330.88 112.87,343.68 112.87,344.08C112.87,344.48 112.47,349.28 112.67,349.28C112.87,349.28 144.27,349.28 144.2,349.2C144.13,349.12 144.67,271.88 144.67,271.88z\" fill=\"#FF0000\" id=\"svg_21\" stroke=\"#000000\" style=\"pointer-events:inherit\"></path><path d=\"M111.87,277.72L107,278.8C107,278.8 88.67,281.92 88.67,282.12C88.67,282.32 68.47,286.12 68.4,286C68.33,285.88 44.67,290.52 44.6,290.4C44.53,290.28 44.87,305.72 44.8,325.6C44.73,345.48 44.47,338.92 44.4,338.8C44.33,338.68 44.67,357.52 44.67,357.72C44.67,357.92 72.67,357.72 72.6,357.6C72.53,357.48 112.67,357.92 112.6,357.8C112.53,357.68 111.87,277.72 111.87,277.72z\" fill=\"#FF0000\" id=\"svg_23\" stroke=\"#000000\" style=\"pointer-events:inherit\"></path><path d=\"M608.83,184.92L576,190.6L577.2,339.6L576.6,349.8L609,349.4L608.83,184.92z\" fill=\"#FF0000\" id=\"svg_24\" stroke=\"#000000\" style=\"pointer-events:inherit\"></path><path d=\"M643.23,349.12L609.4,349.2L608.6,184.4L622.2,182.6L643.2,178.4L643.2,231.2L643.23,349.12z\" fill=\"#FF0000\" id=\"svg_26\" stroke=\"#000000\" style=\"pointer-events:inherit\"></path><path d=\"M677.03,171.52L643.2,178L643.4,278.6L643.6,319.8L643.2,349.4L677,349.2L676.8,286.6L677,244.6L677.03,171.52z\" fill=\"#FF0000\" id=\"svg_27\" stroke=\"#000000\" style=\"pointer-events:inherit\"></path><path d=\"M677.23,349.12L678.6,349L678.2,357.2L745,357.4L744.8,297L739.2,296.8C739.2,296.8 739.43,252.92 739.23,252.92C739.03,252.92 712.23,252.92 712.2,252.8C712.17,252.68 712.03,165.32 712,165.6C711.97,165.88 696.69,167.97 689.78,169.02C682.86,170.08 677.62,170.86 677.6,170.8C677.59,170.74 677.49,215.32 677.4,259.91C677.31,304.51 677.23,349.12 677.23,349.12z\" fill=\"#FF0000\" id=\"svg_28\" stroke=\"#000000\" style=\"pointer-events:inherit\"></path><text fill=\"#000000\" font-family=\"Serif\" font-size=\"24\" font-weight=\"bold\" id=\"svg_29\" stroke=\"#000000\" stroke-width=\"0\" text-anchor=\"middle\" text-decoration=\"underline\" x=\"402.78\" xml:space=\"preserve\" y=\"437.26\" style=\"pointer-events:inherit\">دلمون1</text></g></svg>"
+        }
+      ]
+    },
+    "Orders": {
+      "exists": true,
+      "record_count": 613,
+      "columns": [
+        {
+          "name": "Id",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "Name",
+          "type": "nvarchar",
+          "nullable": false,
+          "max_length": 255
+        },
+        {
+          "name": "EmployeeId",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "OrderTypeId",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "FormTemplateId",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "FormTemplateSubmissionData",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "ExeptedDate",
+          "type": "datetime",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "OrderCategoryId",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "Priority",
+          "type": "nvarchar",
+          "nullable": false,
+          "max_length": 50
+        },
+        {
+          "name": "OrderDetails",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "Status",
+          "type": "nvarchar",
+          "nullable": false,
+          "max_length": 50
+        },
+        {
+          "name": "CurrentAprovalEmployeeId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CreatedId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CreatedName",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "CreatedTime",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "LastModifyId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "LastModifyName",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "LastModifyTime",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        }
+      ],
+      "sample_data": [
+        {
+          "Id": "13",
+          "Name": "طلب إجازة سنوية",
+          "EmployeeId": "1",
+          "OrderTypeId": "28",
+          "FormTemplateId": "3385",
+          "FormTemplateSubmissionData": "{\"empselect\":\"\",\"vactiontype\":\"\",\"begindatevaction\":\"\",\"Vationreturn\":\"2025-01-09T12:00:00+03:00\",\"tickets\":\"\",\"exitsandenter\":\"\",\"note\":\"\",\"employeeName\":\"\",\"manager\":\"\",\"management\":\"\",\"jobDesc\":\"\",\"subJob\":\"\",\"joinDate\":\"\",\"startDate\":\"\",\"nationality\":\"\",\"company\":\"\",\"submit\":true,\"totalpay\":33}",
+          "ExeptedDate": "2025-02-02 13:46:40.827000",
+          "OrderCategoryId": "3",
+          "Priority": "عاجلة",
+          "OrderDetails": "test",
+          "Status": "جديد",
+          "CurrentAprovalEmployeeId": null,
+          "CreatedId": null,
+          "CreatedName": null,
+          "CreatedTime": null,
+          "LastModifyId": null,
+          "LastModifyName": null,
+          "LastModifyTime": null
+        },
+        {
+          "Id": "14",
+          "Name": "طلب إجازة سنوية",
+          "EmployeeId": "1",
+          "OrderTypeId": "28",
+          "FormTemplateId": "3385",
+          "FormTemplateSubmissionData": "{\"empselect\":\"\",\"vactiontype\":\"5\",\"begindatevaction\":\"\",\"Vationreturn\":\"2025-01-09T12:00:00+03:00\",\"tickets\":\"\",\"exitsandenter\":\"\",\"note\":\"\",\"employeeName\":\"\",\"manager\":\"\",\"management\":\"\",\"jobDesc\":\"\",\"subJob\":\"\",\"joinDate\":\"\",\"startDate\":\"\",\"nationality\":\"\",\"company\":\"\",\"submit\":true}",
+          "ExeptedDate": "2025-02-03 11:50:00.920000",
+          "OrderCategoryId": "3",
+          "Priority": "متوسطة",
+          "OrderDetails": "test",
+          "Status": "جديد",
+          "CurrentAprovalEmployeeId": null,
+          "CreatedId": null,
+          "CreatedName": null,
+          "CreatedTime": null,
+          "LastModifyId": null,
+          "LastModifyName": null,
+          "LastModifyTime": null
+        },
+        {
+          "Id": "15",
+          "Name": "طلب إجازة سنوية",
+          "EmployeeId": "75",
+          "OrderTypeId": "28",
+          "FormTemplateId": "3385",
+          "FormTemplateSubmissionData": "{\"empselect\":\"\",\"vactiontype\":\"\",\"begindatevaction\":\"\",\"Vationreturn\":\"2025-01-09T12:00:00+03:00\",\"tickets\":\"\",\"exitsandenter\":\"\",\"note\":\"\",\"employeeName\":\"\",\"manager\":\"\",\"management\":\"\",\"jobDesc\":\"\",\"subJob\":\"\",\"joinDate\":\"\",\"startDate\":\"\",\"nationality\":\"\",\"company\":\"\",\"submit\":true}",
+          "ExeptedDate": "2025-02-03 11:51:12.707000",
+          "OrderCategoryId": "3",
+          "Priority": "عاجلة",
+          "OrderDetails": "تجربة ",
+          "Status": "جديد",
+          "CurrentAprovalEmployeeId": null,
+          "CreatedId": null,
+          "CreatedName": null,
+          "CreatedTime": null,
+          "LastModifyId": null,
+          "LastModifyName": null,
+          "LastModifyTime": null
+        }
+      ]
+    },
+    "Fund": {
+      "exists": true,
+      "record_count": 18,
+      "columns": [
+        {
+          "name": "Id",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "FundName",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "FundDescription",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "CompanyID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AddedBy",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AddedDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AccountID",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "UserId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        }
+      ],
+      "sample_data": [
+        {
+          "Id": "1",
+          "FundName": "صندوق عهدة فؤاد الضبيعي",
+          "FundDescription": null,
+          "CompanyID": "1",
+          "AddedBy": null,
+          "AddedDate": null,
+          "AccountID": "0102003001",
+          "UserId": null
+        },
+        {
+          "Id": "2",
+          "FundName": "صندوق الصندوق",
+          "FundDescription": null,
+          "CompanyID": "1",
+          "AddedBy": null,
+          "AddedDate": null,
+          "AccountID": "0102003002",
+          "UserId": null
+        },
+        {
+          "Id": "3",
+          "FundName": "صندوق عهدة زياد الطوبجي",
+          "FundDescription": null,
+          "CompanyID": "1",
+          "AddedBy": null,
+          "AddedDate": null,
+          "AccountID": "0102003003",
+          "UserId": null
+        }
+      ]
+    },
+    "Bank": {
+      "exists": true,
+      "record_count": 18,
+      "columns": [
+        {
+          "name": "Id",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "Name",
+          "type": "nvarchar",
+          "nullable": false,
+          "max_length": 256
+        },
+        {
+          "name": "Address",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 1000
+        },
+        {
+          "name": "PhoneNumber",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 10
+        },
+        {
+          "name": "Email",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 256
+        },
+        {
+          "name": "AccountID",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "NameEn",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 256
+        },
+        {
+          "name": "Fax",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 10
+        },
+        {
+          "name": "PostMail",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 256
+        },
+        {
+          "name": "IsActive",
+          "type": "bit",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "UnActiveDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Note",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "CompanyID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AddedDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AddedBy",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        }
+      ],
+      "sample_data": [
+        {
+          "Id": "1",
+          "Name": "مصرف الراجحي",
+          "Address": null,
+          "PhoneNumber": null,
+          "Email": null,
+          "AccountID": "0102002001",
+          "NameEn": null,
+          "Fax": null,
+          "PostMail": null,
+          "IsActive": "True",
+          "UnActiveDate": null,
+          "Note": null,
+          "CompanyID": "1",
+          "AddedDate": null,
+          "AddedBy": null
+        },
+        {
+          "Id": "2",
+          "Name": "مصرف الراجحي مؤسسة صالح الضبيعي",
+          "Address": null,
+          "PhoneNumber": null,
+          "Email": null,
+          "AccountID": "0102002002",
+          "NameEn": null,
+          "Fax": null,
+          "PostMail": null,
+          "IsActive": "True",
+          "UnActiveDate": null,
+          "Note": null,
+          "CompanyID": "1",
+          "AddedDate": null,
+          "AddedBy": null
+        },
+        {
+          "Id": "3",
+          "Name": "مصرف الراجحي مكتب اعمال دلمون",
+          "Address": null,
+          "PhoneNumber": null,
+          "Email": null,
+          "AccountID": "0102002003",
+          "NameEn": null,
+          "Fax": null,
+          "PostMail": null,
+          "IsActive": "True",
+          "UnActiveDate": null,
+          "Note": null,
+          "CompanyID": "1",
+          "AddedDate": null,
+          "AddedBy": null
+        }
+      ]
+    },
+    "Currency": {
+      "exists": true,
+      "record_count": 2,
+      "columns": [
+        {
+          "name": "Id",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "Name",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "Shurtcut",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        }
+      ],
+      "sample_data": [
+        {
+          "Id": "1",
+          "Name": "ريال سعودي",
+          "Shurtcut": "ر.س"
+        },
+        {
+          "Id": "2",
+          "Name": "دولار",
+          "Shurtcut": "$"
+        }
+      ]
+    },
+    "AccountRecord": {
+      "exists": true,
+      "record_count": 11,
+      "columns": [
+        {
+          "name": "Id",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "MainRecordType",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "MainRecordID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AccountRNo",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AccountID",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "SubAccountID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Title",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "Note",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "Currency",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CurrencyConvertID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Rate",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ConvertPrice",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Debit",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Credit",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "DebitForeign",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CreditForeign",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsActive",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "PeriodID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CompanyID",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "AddedBy",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AddedDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsReviewed",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ReviewedBy",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ReviewedDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsConfirmed",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ConfirmedBy",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ConfirmedDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsClosed",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ClosedBy",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ClosedDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "UpdateBy",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "UpdateDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CurrentSate",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "DailyRecord_Id",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CostCenterID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        }
+      ],
+      "sample_data": [
+        {
+          "Id": "1",
+          "MainRecordType": "1",
+          "MainRecordID": "1",
+          "AccountRNo": null,
+          "AccountID": "100101.00",
+          "SubAccountID": "0",
+          "Title": "حساب الطابعة",
+          "Note": "دفع مبلغ حساب الطابعة",
+          "Currency": "1",
+          "CurrencyConvertID": "1",
+          "Rate": "1.00",
+          "ConvertPrice": "1.00",
+          "Debit": "0.00",
+          "Credit": "550.00",
+          "DebitForeign": null,
+          "CreditForeign": null,
+          "IsActive": null,
+          "PeriodID": "1",
+          "CompanyID": "0",
+          "AddedBy": null,
+          "AddedDate": null,
+          "IsReviewed": null,
+          "ReviewedBy": null,
+          "ReviewedDate": null,
+          "IsConfirmed": null,
+          "ConfirmedBy": null,
+          "ConfirmedDate": null,
+          "IsClosed": null,
+          "ClosedBy": null,
+          "ClosedDate": null,
+          "UpdateBy": null,
+          "UpdateDate": null,
+          "CurrentSate": null,
+          "DailyRecord_Id": null,
+          "CostCenterID": null
+        },
+        {
+          "Id": "2",
+          "MainRecordType": "1",
+          "MainRecordID": "1",
+          "AccountRNo": null,
+          "AccountID": "1001.00",
+          "SubAccountID": "1",
+          "Title": "ح/ الصندوق",
+          "Note": "دفع مبلغ حساب الطابعة",
+          "Currency": "1",
+          "CurrencyConvertID": "1",
+          "Rate": "1.00",
+          "ConvertPrice": "1.00",
+          "Debit": "500.00",
+          "Credit": "0.00",
+          "DebitForeign": "0.00",
+          "CreditForeign": "0.00",
+          "IsActive": "False",
+          "PeriodID": "0",
+          "CompanyID": "0",
+          "AddedBy": "0",
+          "AddedDate": "2020-08-08 12:20:05.797000",
+          "IsReviewed": "False",
+          "ReviewedBy": "0",
+          "ReviewedDate": "2020-08-08 12:20:05.797000",
+          "IsConfirmed": "False",
+          "ConfirmedBy": "0",
+          "ConfirmedDate": "2020-08-08 12:20:05.797000",
+          "IsClosed": "False",
+          "ClosedBy": "0",
+          "ClosedDate": "2020-08-08 12:20:05.797000",
+          "UpdateBy": "2020-08-08 12:20:05.797000",
+          "UpdateDate": "2020-08-08 12:20:05.797000",
+          "CurrentSate": "0",
+          "DailyRecord_Id": null,
+          "CostCenterID": null
+        },
+        {
+          "Id": "1002",
+          "MainRecordType": "1",
+          "MainRecordID": "1",
+          "AccountRNo": null,
+          "AccountID": "1001.00",
+          "SubAccountID": "0",
+          "Title": "حساب الطابعة 2",
+          "Note": "دفع مبلغ حساب الطابعة 2",
+          "Currency": "0",
+          "CurrencyConvertID": "0",
+          "Rate": "0.00",
+          "ConvertPrice": "0.00",
+          "Debit": "0.00",
+          "Credit": "150.00",
+          "DebitForeign": "0.00",
+          "CreditForeign": "0.00",
+          "IsActive": "False",
+          "PeriodID": "0",
+          "CompanyID": "0",
+          "AddedBy": "0",
+          "AddedDate": "2020-08-15 22:31:24.147000",
+          "IsReviewed": "False",
+          "ReviewedBy": "0",
+          "ReviewedDate": "2020-08-15 22:31:24.147000",
+          "IsConfirmed": "False",
+          "ConfirmedBy": "0",
+          "ConfirmedDate": "2020-08-15 22:31:24.147000",
+          "IsClosed": "False",
+          "ClosedBy": "0",
+          "ClosedDate": "2020-08-15 22:31:24.147000",
+          "UpdateBy": "2020-08-15 22:31:24.147000",
+          "UpdateDate": "2020-08-15 22:31:24.147000",
+          "CurrentSate": "0",
+          "DailyRecord_Id": null,
+          "CostCenterID": null
+        }
+      ]
+    },
+    "Transactions": {
+      "exists": true,
+      "record_count": 63206,
+      "columns": [
+        {
+          "name": "Id",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "TransactionHeaderID",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "MainRecordType",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AccountRNo",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AccountID",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "Note",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "Debit",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Credit",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CostCenterID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "PriodicID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CompanyID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AddedBy",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AddedDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsActive",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "MainRecordID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "RecordNo",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "RecordDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "old_costceter",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AqdId",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        }
+      ],
+      "sample_data": [
+        {
+          "Id": "1",
+          "TransactionHeaderID": "0",
+          "MainRecordType": "4",
+          "AccountRNo": "156",
+          "AccountID": "0102002002",
+          "Note": "رصيد افتتاحي لـ(مصرف الراجحي مؤسسة صالح الضبيعي)",
+          "Debit": "136776.0000",
+          "Credit": "0.0000",
+          "CostCenterID": null,
+          "PriodicID": "1",
+          "CompanyID": "1",
+          "AddedBy": "34",
+          "AddedDate": "2021-01-02 12:56:34.707000",
+          "IsActive": "True",
+          "MainRecordID": "156",
+          "RecordNo": null,
+          "RecordDate": "2021-01-02 12:56:34.707000",
+          "old_costceter": null,
+          "AqdId": null
+        },
+        {
+          "Id": "2",
+          "TransactionHeaderID": "0",
+          "MainRecordType": "4",
+          "AccountRNo": "157",
+          "AccountID": "0102002003",
+          "Note": "رصيد افتتاحي لـ(مصرف الراجحي مكتب اعمال دلمون)",
+          "Debit": "15101.5400",
+          "Credit": "0.0000",
+          "CostCenterID": null,
+          "PriodicID": "1",
+          "CompanyID": "1",
+          "AddedBy": "34",
+          "AddedDate": "2021-01-02 12:57:00.097000",
+          "IsActive": "True",
+          "MainRecordID": "157",
+          "RecordNo": null,
+          "RecordDate": "2021-01-02 12:57:00.097000",
+          "old_costceter": null,
+          "AqdId": null
+        },
+        {
+          "Id": "3",
+          "TransactionHeaderID": "0",
+          "MainRecordType": "4",
+          "AccountRNo": "158",
+          "AccountID": "0102002004",
+          "Note": "رصيد افتتاحي لـ(مصرف الانماء مؤسسة صالح الضبيعي)",
+          "Debit": "19250.0000",
+          "Credit": "0.0000",
+          "CostCenterID": null,
+          "PriodicID": "1",
+          "CompanyID": "1",
+          "AddedBy": "34",
+          "AddedDate": "2021-01-02 12:57:21.687000",
+          "IsActive": "True",
+          "MainRecordID": "158",
+          "RecordNo": null,
+          "RecordDate": "2021-01-02 12:57:21.687000",
+          "old_costceter": null,
+          "AqdId": null
+        }
+      ]
+    },
+    "FinancialDue": {
+      "exists": true,
+      "record_count": 0,
+      "columns": [
+        {
+          "name": "Id",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "FinancialDueTitle",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": 50
+        },
+        {
+          "name": "Taxable",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "TaxRatio",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        }
+      ],
+      "sample_data": []
+    },
+    "DelmonAccount": {
+      "exists": true,
+      "record_count": 1010,
+      "columns": [
+        {
+          "name": "Id",
+          "type": "int",
+          "nullable": false,
+          "max_length": null
+        },
+        {
+          "name": "AccountID",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "ParentId",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "Parents",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "SubAccountTypeID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "SubAccountId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "LevelId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsFinal",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Name",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "NameEn",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "IsDebit",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CenterId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AccountClassId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "OpeningBalance",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Debit",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Credit",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CurrencyID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "OpeningDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "CloseDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AccountGroupId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "ReportTypeId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "FlowTypeId",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsActive",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "IsBalance",
+          "type": "bit",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "LastReviewDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Notes",
+          "type": "nvarchar",
+          "nullable": true,
+          "max_length": -1
+        },
+        {
+          "name": "CompanyID",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AddedBy",
+          "type": "int",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "AddedDate",
+          "type": "datetime",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "old_costceter",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        },
+        {
+          "name": "Tax",
+          "type": "decimal",
+          "nullable": true,
+          "max_length": null
+        }
+      ],
+      "sample_data": [
+        {
+          "Id": "1",
+          "AccountID": "01",
+          "ParentId": "0",
+          "Parents": "-0",
+          "SubAccountTypeID": null,
+          "SubAccountId": null,
+          "LevelId": "1",
+          "IsFinal": null,
+          "Name": "الاصول",
+          "NameEn": "assets",
+          "IsDebit": null,
+          "CenterId": null,
+          "AccountClassId": "1",
+          "OpeningBalance": null,
+          "Debit": "0.0000",
+          "Credit": "0.0000",
+          "CurrencyID": null,
+          "OpeningDate": "2021-01-01 00:00:00",
+          "CloseDate": null,
+          "AccountGroupId": null,
+          "ReportTypeId": "1",
+          "FlowTypeId": null,
+          "IsActive": null,
+          "IsBalance": null,
+          "LastReviewDate": null,
+          "Notes": null,
+          "CompanyID": "1",
+          "AddedBy": "34",
+          "AddedDate": "2020-12-14 13:23:29.073000",
+          "old_costceter": null,
+          "Tax": null
+        },
+        {
+          "Id": "2",
+          "AccountID": "0101",
+          "ParentId": "01",
+          "Parents": "-0-1",
+          "SubAccountTypeID": null,
+          "SubAccountId": null,
+          "LevelId": "2",
+          "IsFinal": null,
+          "Name": "الاصول الثابتة",
+          "NameEn": "",
+          "IsDebit": null,
+          "CenterId": null,
+          "AccountClassId": "1",
+          "OpeningBalance": null,
+          "Debit": "0.0000",
+          "Credit": "0.0000",
+          "CurrencyID": null,
+          "OpeningDate": "2021-01-01 00:00:00",
+          "CloseDate": null,
+          "AccountGroupId": null,
+          "ReportTypeId": null,
+          "FlowTypeId": null,
+          "IsActive": null,
+          "IsBalance": null,
+          "LastReviewDate": null,
+          "Notes": null,
+          "CompanyID": "1",
+          "AddedBy": "34",
+          "AddedDate": "2020-12-14 13:25:16.743000",
+          "old_costceter": null,
+          "Tax": null
+        },
+        {
+          "Id": "3",
+          "AccountID": "02",
+          "ParentId": "0",
+          "Parents": "-0",
+          "SubAccountTypeID": null,
+          "SubAccountId": null,
+          "LevelId": "1",
+          "IsFinal": null,
+          "Name": "حقوق الملكية والخصوم",
+          "NameEn": "Liabilities and equity",
+          "IsDebit": null,
+          "CenterId": null,
+          "AccountClassId": "1",
+          "OpeningBalance": null,
+          "Debit": "0.0000",
+          "Credit": "0.0000",
+          "CurrencyID": null,
+          "OpeningDate": "2021-01-01 03:00:00",
+          "CloseDate": null,
+          "AccountGroupId": null,
+          "ReportTypeId": "1",
+          "FlowTypeId": null,
+          "IsActive": null,
+          "IsBalance": null,
+          "LastReviewDate": null,
+          "Notes": null,
+          "CompanyID": "1",
+          "AddedBy": "34",
+          "AddedDate": "2020-12-14 03:00:00",
+          "old_costceter": null,
+          "Tax": null
+        }
+      ]
+    },
+    "CostCenter": {
+      "exists": false,
+      "error": "('ODBC SQL type -155 is not yet supported.  column-index=8  type=-155', 'HY106')"
+    }
+  },
+  "all_tables": [
+    "dbo.__EFMigrationsHistory",
+    "dbo.__MigrationHistory",
+    "dbo.AccountClass",
+    "dbo.AccountClassbak",
+    "dbo.AccountGroup",
+    "dbo.AccountRecord",
+    "dbo.AccountRecordState",
+    "dbo.AccountState",
+    "dbo.Address",
+    "dbo.AnnualIncreaseType",
+    "dbo.ApprovalActions",
+    "dbo.AppTaskRole",
+    "dbo.AqarOwner",
+    "dbo.AqarType",
+    "dbo.AqarUnit",
+    "dbo.AqarUnitbak",
+    "dbo.AqdAddionalInfo",
+    "dbo.aqdareatmp",
+    "dbo.AqdDoc",
+    "dbo.AqdDocLine",
+    "dbo.AqdExtraOption",
+    "dbo.AqdOtherOption",
+    "dbo.AqdPeriod",
+    "dbo.AqdTerm",
+    "dbo.AqdTermImage",
+    "dbo.AspNetRoleClaims",
+    "dbo.AspNetRoles",
+    "dbo.AspNetUserClaims",
+    "dbo.AspNetUserLogins",
+    "dbo.AspNetUserRoles",
+    "dbo.AspNetUsers",
+    "dbo.AspNetUserTokens",
+    "dbo.Attendance",
+    "dbo.Attendance2704",
+    "dbo.Attendance29042023",
+    "dbo.attendancedate",
+    "dbo.Attendanceold",
+    "dbo.AttendStatus",
+    "dbo.attlog",
+    "dbo.Auhda",
+    "dbo.Bank",
+    "dbo.BankHR",
+    "dbo.BankTransfer",
+    "dbo.BankTransferDetails",
+    "dbo.Batch",
+    "dbo.BatchItem",
+    "dbo.BillItemList",
+    "dbo.Building",
+    "dbo.Certificate",
+    "dbo.City",
+    "dbo.Client",
+    "dbo.ClosePermissions",
+    "dbo.CommercialActivities",
+    "dbo.Company",
+    "dbo.CompanyHolidays",
+    "dbo.CompanyMajor",
+    "dbo.CompanyWorkingDay",
+    "dbo.Confirm",
+    "dbo.ContactType",
+    "dbo.Contractstt",
+    "dbo.ContractTerm",
+    "dbo.CostCenter",
+    "dbo.CostCenter_Bak",
+    "dbo.Country",
+    "dbo.Course",
+    "dbo.Currency",
+    "dbo.CurrencyConvert",
+    "dbo.Custody",
+    "dbo.CustodyItem",
+    "dbo.customerdata",
+    "dbo.CustomerOpeningBalance",
+    "dbo.Customers",
+    "dbo.customerskamal",
+    "dbo.DailyDetails",
+    "dbo.DailyRecord",
+    "dbo.DailyRecordQrCode",
+    "dbo.DailyRecordState",
+    "dbo.Days",
+    "dbo.DBCustomer",
+    "dbo.Degree",
+    "dbo.DeliverOrder",
+    "dbo.Delmon_Tables",
+    "dbo.DelmonAccount",
+    "dbo.DelmonTask",
+    "dbo.delmontask21092022",
+    "dbo.Department",
+    "dbo.DepartmentLocation",
+    "dbo.Depreciations",
+    "dbo.Document",
+    "dbo.DocumentClassification",
+    "dbo.DocumentComplaint",
+    "dbo.DocumentConformity",
+    "dbo.DocumentDevelopment",
+    "dbo.documentinsuranceFordelete",
+    "dbo.DocumentQuality",
+    "dbo.DocumentType",
+    "dbo.EInvoiceCompanyInfo",
+    "dbo.EInvoiceIdentifierType",
+    "dbo.EInvoiceSetting",
+    "dbo.EInvoiceState",
+    "dbo.EInvoiceStatusTrack",
+    "dbo.EInvoiceTrack",
+    "dbo.EInvState",
+    "dbo.EmailReplies",
+    "dbo.Emails",
+    "dbo.EmplloyeeDocument",
+    "dbo.EmployAttendance",
+    "dbo.EmployeeAAA",
+    "dbo.EmployeeAttach",
+    "dbo.EmployeeBank",
+    "dbo.EmployeeContact",
+    "dbo.EmployeeCourse",
+    "dbo.EmployeeFinancialDue",
+    "dbo.EmployeeManagement",
+    "dbo.EmployeeQualification",
+    "dbo.Employees",
+    "dbo.EmployeeStopping",
+    "dbo.EmployeeTransfer",
+    "dbo.EmploymentStatus",
+    "dbo.EmploymentStatusTrack",
+    "dbo.EmployVacationsBalance",
+    "dbo.emptmp",
+    "dbo.emptypa",
+    "dbo.ExtractionBatches",
+    "dbo.ExtractionBrokerageEntityandBrokerDatas",
+    "dbo.ExtractionContractDatas",
+    "dbo.ExtractionFiles",
+    "dbo.ExtractionFinancialDatas",
+    "dbo.ExtractionLessorDatas",
+    "dbo.ExtractionLessorRepresentativeDatas",
+    "dbo.ExtractionPropertyDatas",
+    "dbo.ExtractionRentalUnitsDatas",
+    "dbo.ExtractionRentPaymentsSchedules",
+    "dbo.ExtractionRoots",
+    "dbo.ExtractionTenantCommercialActivities",
+    "dbo.ExtractionTenantDatas",
+    "dbo.ExtractionTenantRepresentativeData",
+    "dbo.ExtractionTitleDeedsDatas",
+    "dbo.FinancialAvailability",
+    "dbo.FinancialDue",
+    "dbo.FingerPrint",
+    "dbo.FingerPrintDevice",
+    "dbo.FingerPrintTransaction",
+    "dbo.FlowType",
+    "dbo.FormOrder",
+    "dbo.FormTemplate",
+    "dbo.formtemplatefordelete",
+    "dbo.formtemplateplan",
+    "dbo.FrequencyDoc",
+    "dbo.Fund",
+    "dbo.HandGDayFirst",
+    "dbo.HandGDayFirst_7",
+    "dbo.HandGDayFirst_BAK",
+    "dbo.HandGDayFirstN",
+    "dbo.HandGDayFirstold",
+    "dbo.HT_Tables",
+    "dbo.IdentityType",
+    "dbo.idmarketing2",
+    "dbo.Institute",
+    "dbo.Invoice",
+    "dbo.InvoiceOtherOption",
+    "dbo.InvoiceOtherOptionTemp",
+    "dbo.InvoiceSadadDetail",
+    "dbo.InvoiceTemp",
+    "dbo.ItemTree",
+    "dbo.ItemUnit",
+    "dbo.Job",
+    "dbo.JobCategory",
+    "dbo.JobCategoryVacation",
+    "dbo.JobLevel",
+    "dbo.JobManagementCategory",
+    "dbo.JobPosition",
+    "dbo.JobType",
+    "dbo.khadamat",
+    "dbo.LeavePermission",
+    "dbo.LeaveType",
+    "dbo.LegalTahseel",
+    "dbo.LevelDigit",
+    "dbo.Location",
+    "dbo.MainClass",
+    "dbo.MainClassbak",
+    "dbo.MainUsers",
+    "dbo.ManagementTree",
+    "dbo.MaritalStatus",
+    "dbo.MonthlyAttendance",
+    "dbo.MonthlyCommitment",
+    "dbo.Nationality",
+    "dbo.Notifications",
+    "dbo.OpeningBalance",
+    "dbo.OrderApproved",
+    "dbo.OrderAttachments",
+    "dbo.OrderCategories",
+    "dbo.OrderComments",
+    "dbo.Orders",
+    "dbo.OrderStatus",
+    "dbo.OrderTypeApproved",
+    "dbo.OrderTypeApprovedCondition",
+    "dbo.OrderTypes",
+    "dbo.OtherOption",
+    "dbo.Party",
+    "dbo.PartyMember",
+    "dbo.PaymentDetails",
+    "dbo.PaymentVoucher",
+    "dbo.paytmp",
+    "dbo.PayType",
+    "dbo.Performance",
+    "dbo.Period",
+    "dbo.Plan",
+    "dbo.PostalZone",
+    "dbo.Project",
+    "dbo.ProjectVatInfo",
+    "dbo.PromissoryNote",
+    "dbo.Qualification",
+    "dbo.QualificationType",
+    "dbo.Reason",
+    "dbo.ReceiptDetails",
+    "dbo.ReceiptVoucher",
+    "dbo.Religion",
+    "dbo.RentalType",
+    "dbo.RepeatedTables",
+    "dbo.ReportType",
+    "dbo.Reservation",
+    "dbo.Resign",
+    "dbo.Roles",
+    "dbo.SalaryCategory",
+    "dbo.SalaryHistory",
+    "dbo.SalaryItems",
+    "dbo.SalaryItemType",
+    "dbo.SalaryMonthly",
+    "dbo.SalaryMonthlyline",
+    "dbo.ScientificSpecialization",
+    "dbo.SettingIntials",
+    "dbo.SettingsKeys",
+    "dbo.SettingsValues",
+    "dbo.StopWorking",
+    "dbo.Store",
+    "dbo.SubAccountType",
+    "dbo.sysdiagrams",
+    "dbo.TableConfirm",
+    "dbo.TableStatus",
+    "dbo.tahseeltable",
+    "dbo.TargetCustmers",
+    "dbo.TaskFolder",
+    "dbo.TaskProcessOrder",
+    "dbo.TaskState",
+    "dbo.TaskTable",
+    "dbo.TaskType",
+    "dbo.TaxRate",
+    "dbo.TaxTerm",
+    "dbo.TB_Reviews1",
+    "dbo.tbclosedtask",
+    "dbo.tbemplogin",
+    "dbo.tbIPs",
+    "dbo.tbljobDays",
+    "dbo.tbmonth",
+    "dbo.tbpaydate",
+    "dbo.tbpaydate2175",
+    "dbo.tbpaydateArshef",
+    "dbo.tbWhatIf",
+    "dbo.tbworker",
+    "dbo.tbworkjob",
+    "dbo.tbworkjobfinger",
+    "dbo.Tempelates",
+    "dbo.TemplateType",
+    "dbo.Tenats",
+    "dbo.TimelySetting",
+    "dbo.tmpdd",
+    "dbo.tmpidmarking",
+    "dbo.TrackRecord",
+    "dbo.TrackTable",
+    "dbo.TrackTableFiled",
+    "dbo.TrackValue",
+    "dbo.Training",
+    "dbo.TrainingEmployee",
+    "dbo.TransactionHeaders",
+    "dbo.Transactions",
+    "dbo.TransactionType",
+    "dbo.typeidtmp",
+    "dbo.Unit",
+    "dbo.University",
+    "dbo.UserClaims",
+    "dbo.UserLogins",
+    "dbo.UserRoles",
+    "dbo.Users",
+    "dbo.Vacation",
+    "dbo.VacationBalance",
+    "dbo.VacationBalanceTrack",
+    "dbo.VacationOrders",
+    "dbo.VacationTrack",
+    "dbo.VacationType",
+    "dbo.Warehouse",
+    "dbo.WeeklyDay",
+    "dbo.WorkExperience",
+    "dbo.WorkOnZATCAEnvironment",
+    "dbo.YearlyVacationBalance"
+  ]
+}
