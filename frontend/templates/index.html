@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ app_name }} - نظام التحليل المالي والإداري الذكي</title>
+    
+    <!-- Bootstrap RTL -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts - Arabic -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Custom CSS -->
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --success-color: #27ae60;
+            --warning-color: #f39c12;
+            --danger-color: #e74c3c;
+            --dark-color: #34495e;
+            --light-color: #ecf0f1;
+        }
+        
+        * {
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #2c3e50;
+        }
+        
+        .navbar {
+            background: rgba(44, 62, 80, 0.95) !important;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+        }
+        
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #fff !important;
+        }
+        
+        .main-container {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            margin-top: 2rem;
+            padding: 2rem;
+        }
+        
+        .welcome-section {
+            text-align: center;
+            padding: 3rem 1rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+        }
+        
+        .welcome-section h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--secondary-color);
+        }
+        
+        .btn-primary {
+            background: linear-gradient(45deg, var(--secondary-color), #2980b9);
+            border: none;
+            border-radius: 10px;
+            padding: 12px 25px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+        }
+        
+        .login-section {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .form-control {
+            border-radius: 10px;
+            border: 2px solid #ecf0f1;
+            padding: 12px 15px;
+            transition: border-color 0.3s ease;
+        }
+        
+        .form-control:focus {
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25);
+        }
+        
+        .analysis-section {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            margin-top: 2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .alert {
+            border-radius: 10px;
+            border: none;
+        }
+        
+        .loading {
+            display: none;
+        }
+        
+        .loading.show {
+            display: block;
+        }
+        
+        .table {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .badge {
+            font-size: 0.9rem;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+        }
+        
+        .security-level-high {
+            background-color: var(--danger-color);
+        }
+        
+        .security-level-medium {
+            background-color: var(--warning-color);
+        }
+        
+        .security-level-low {
+            background-color: var(--success-color);
+        }
+        
+        @media (max-width: 768px) {
+            .welcome-section h1 {
+                font-size: 1.8rem;
+            }
+            
+            .main-container {
+                margin-top: 1rem;
+                padding: 1rem;
+            }
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            color: rgba(255,255,255,0.8);
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-brain me-2"></i>
+                {{ app_name }}
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">الميزات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#analysis">التحليل</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item" id="loginNav">
+                        <a class="nav-link" href="#login">
+                            <i class="fas fa-sign-in-alt me-1"></i>
+                            تسجيل الدخول
+                        </a>
+                    </li>
+                    <li class="nav-item d-none" id="userNav">
+                        <span class="nav-link">
+                            <i class="fas fa-user me-1"></i>
+                            <span id="userName">المستخدم</span>
+                        </span>
+                    </li>
+                    <li class="nav-item d-none" id="logoutNav">
+                        <a class="nav-link" href="#" onclick="logout()">
+                            <i class="fas fa-sign-out-alt me-1"></i>
+                            تسجيل الخروج
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container" style="margin-top: 80px;">
+        
+        <!-- Welcome Section -->
+        <section id="home" class="welcome-section">
+            <h1>
+                <i class="fas fa-robot me-3"></i>
+                مرحباً بكم في {{ app_name }}
+            </h1>
+            <p class="lead mb-4">
+                نظام ذكاء اصطناعي متقدم للتحليل المالي والإداري مع حماية قصوى للبيانات الحساسة
+            </p>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="text-center">
+                        <i class="fas fa-shield-alt fa-2x mb-2"></i>
+                        <h5>أمان متقدم</h5>
+                        <p>حماية متعددة المستويات</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="text-center">
+                        <i class="fas fa-chart-line fa-2x mb-2"></i>
+                        <h5>تحليل ذكي</h5>
+                        <p>رؤى مالية عميقة</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="text-center">
+                        <i class="fas fa-language fa-2x mb-2"></i>
+                        <h5>واجهة عربية</h5>
+                        <p>تصميم متقدم وسهولة استخدام</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Login Section -->
+        <section id="login" class="login-section" style="display: block;">
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <h3 class="text-center mb-4">
+                        <i class="fas fa-sign-in-alt me-2"></i>
+                        تسجيل الدخول للنظام
+                    </h3>
+                    
+                    <div id="loginAlert"></div>
+                    
+                    <form id="loginForm">
+                        <div class="mb-3">
+                            <label for="username" class="form-label">
+                                <i class="fas fa-user me-2"></i>
+                                اسم المستخدم
+                            </label>
+                            <input type="text" class="form-control" id="username" required
+                                   placeholder="أدخل اسم المستخدم">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="password" class="form-label">
+                                <i class="fas fa-lock me-2"></i>
+                                كلمة المرور
+                            </label>
+                            <input type="password" class="form-control" id="password" required
+                                   placeholder="أدخل كلمة المرور">
+                        </div>
+                        
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                <i class="fas fa-sign-in-alt me-2"></i>
+                                دخول النظام
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <div class="text-center mt-4">
+                        <small class="text-muted">
+                            <i class="fas fa-info-circle me-1"></i>
+                            للحصول على بيانات الدخول، يرجى التواصل مع مدير النظام
+                        </small>
+                    </div>
+                    
+                    <!-- Demo Users -->
+                    <div class="mt-4 p-3 bg-light rounded">
+                        <h6 class="text-center mb-3">
+                            <i class="fas fa-users me-2"></i>
+                            حسابات تجريبية للاختبار
+                        </h6>
+                        <div class="row text-center">
+                            <div class="col-4">
+                                <button class="btn btn-sm btn-outline-primary w-100 mb-2" 
+                                        onclick="quickLogin('admin', 'admin123')">
+                                    <i class="fas fa-user-shield"></i><br>
+                                    <small>مدير عام</small>
+                                </button>
+                            </div>
+                            <div class="col-4">
+                                <button class="btn btn-sm btn-outline-success w-100 mb-2" 
+                                        onclick="quickLogin('ceo', 'ceo123')">
+                                    <i class="fas fa-user-tie"></i><br>
+                                    <small>مدير تنفيذي</small>
+                                </button>
+                            </div>
+                            <div class="col-4">
+                                <button class="btn btn-sm btn-outline-info w-100 mb-2" 
+                                        onclick="quickLogin('analyst', 'analyst123')">
+                                    <i class="fas fa-chart-bar"></i><br>
+                                    <small>محلل</small>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="main-container" style="display: none;">
+            <div class="row">
+                <!-- Database Overview -->
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="text-center">
+                            <i class="fas fa-database feature-icon"></i>
+                            <h5>قاعدة البيانات</h5>
+                            <p class="text-muted">نظرة عامة على البيانات</p>
+                            <button class="btn btn-primary" onclick="loadDatabaseOverview()">
+                                <i class="fas fa-eye me-2"></i>
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Predefined Reports -->
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="text-center">
+                            <i class="fas fa-file-alt feature-icon"></i>
+                            <h5>التقارير الجاهزة</h5>
+                            <p class="text-muted">تقارير معدة مسبقاً</p>
+                            <button class="btn btn-primary" onclick="loadPredefinedReports()">
+                                <i class="fas fa-list me-2"></i>
+                                عرض التقارير
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Security Report -->
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="text-center">
+                            <i class="fas fa-shield-alt feature-icon"></i>
+                            <h5>تقرير الأمان</h5>
+                            <p class="text-muted">حالة أمان النظام</p>
+                            <button class="btn btn-primary" onclick="loadSecurityReport()">
+                                <i class="fas fa-lock me-2"></i>
+                                عرض التقرير
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- AI Analysis Section -->
+            <div class="analysis-section">
+                <h4 class="mb-4">
+                    <i class="fas fa-brain me-2"></i>
+                    التحليل الذكي للبيانات
+                </h4>
+                
+                <form id="analysisForm">
+                    <div class="row">
+                        <div class="col-md-8">
+                            <div class="mb-3">
+                                <label for="analysisQuery" class="form-label">
+                                    <i class="fas fa-search me-2"></i>
+                                    استعلام التحليل
+                                </label>
+                                <textarea class="form-control" id="analysisQuery" rows="3" 
+                                         placeholder="اكتب استعلامك هنا، مثل: أريد تحليل المبيعات الشهرية"></textarea>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="mb-3">
+                                <label for="analysisType" class="form-label">
+                                    <i class="fas fa-cogs me-2"></i>
+                                    نوع التحليل
+                                </label>
+                                <select class="form-control" id="analysisType">
+                                    <option value="financial_analysis">تحليل مالي</option>
+                                    <option value="performance_metrics">مؤشرات الأداء</option>
+                                    <option value="trend_analysis">تحليل الاتجاهات</option>
+                                    <option value="risk_assessment">تقييم المخاطر</option>
+                                    <option value="customer_analysis">تحليل العملاء</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-primary btn-lg">
+                            <i class="fas fa-magic me-2"></i>
+                            تحليل ذكي
+                        </button>
+                    </div>
+                </form>
+            </div>
+            
+            <!-- Results Section -->
+            <div id="resultsSection" class="analysis-section d-none">
+                <h4 class="mb-4">
+                    <i class="fas fa-chart-pie me-2"></i>
+                    نتائج التحليل
+                </h4>
+                <div id="resultsContent"></div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Loading Modal -->
+    <div class="modal fade" id="loadingModal" tabindex="-1" data-bs-backdrop="static">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body text-center py-5">
+                    <div class="spinner-border text-primary mb-3" role="status" style="width: 3rem; height: 3rem;">
+                        <span class="visually-hidden">جاري التحميل...</span>
+                    </div>
+                    <h5>جاري التحليل الذكي...</h5>
+                    <p class="text-muted">يرجى الانتظار بينما نقوم بتحليل البيانات</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 دلمون تيم - جميع الحقوق محفوظة | النسخة {{ version }}</p>
+        <p class="small">
+            <i class="fas fa-shield-alt me-1"></i>
+            نظام آمن ومحمي | 
+            <i class="fas fa-brain me-1"></i>
+            مدعوم بالذكاء الاصطناعي
+        </p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script>
+        // Global variables
+        let authToken = null;
+        let userData = null;
+        
+        // Initialize app
+        document.addEventListener('DOMContentLoaded', function() {
+            checkAuthStatus();
+            setupEventListeners();
+        });
+        
+        function setupEventListeners() {
+            // Login form
+            document.getElementById('loginForm').addEventListener('submit', handleLogin);
+            
+            // Analysis form
+            document.getElementById('analysisForm').addEventListener('submit', handleAnalysis);
+        }
+        
+        function checkAuthStatus() {
+            const token = localStorage.getItem('authToken');
+            if (token) {
+                authToken = token;
+                showDashboard();
+            }
+        }
+        
+        async function handleLogin(e) {
+            e.preventDefault();
+            
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+            
+            try {
+                showLoading();
+                
+                const response = await fetch('/api/auth/login', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ username, password })
+                });
+                
+                const result = await response.json();
+                
+                hideLoading();
+                
+                if (result.success) {
+                    authToken = result.token;
+                    userData = {
+                        user_id: result.user_id,
+                        role: result.role
+                    };
+                    
+                    localStorage.setItem('authToken', authToken);
+                    localStorage.setItem('userData', JSON.stringify(userData));
+                    
+                    showAlert('success', `🎉 مرحباً ${result.user_id}! تم تسجيل الدخول بنجاح`);
+                    
+                    setTimeout(() => {
+                        showDashboard();
+                    }, 1500);
+                } else {
+                    showAlert('danger', result.error || '❌ خطأ في تسجيل الدخول');
+                }
+                
+            } catch (error) {
+                hideLoading();
+                showAlert('danger', '🔧 خطأ في الاتصال بالخادم');
+                console.error('Login error:', error);
+            }
+        }
+        
+        function quickLogin(username, password) {
+            document.getElementById('username').value = username;
+            document.getElementById('password').value = password;
+            document.getElementById('loginForm').dispatchEvent(new Event('submit'));
+        }
+        
+        function showDashboard() {
+            document.getElementById('login').style.display = 'none';
+            document.getElementById('dashboard').style.display = 'block';
+            
+            // Update navigation
+            document.getElementById('loginNav').classList.add('d-none');
+            document.getElementById('userNav').classList.remove('d-none');
+            document.getElementById('logoutNav').classList.remove('d-none');
+            
+            if (userData) {
+                document.getElementById('userName').textContent = userData.user_id;
+            }
+        }
+        
+        async function logout() {
+            try {
+                if (authToken) {
+                    await fetch('/api/auth/logout', {
+                        method: 'POST',
+                        headers: {
+                            'Authorization': `Bearer ${authToken}`
+                        }
+                    });
+                }
+                
+                authToken = null;
+                userData = null;
+                localStorage.removeItem('authToken');
+                localStorage.removeItem('userData');
+                
+                document.getElementById('login').style.display = 'block';
+                document.getElementById('dashboard').style.display = 'none';
+                
+                // Update navigation
+                document.getElementById('loginNav').classList.remove('d-none');
+                document.getElementById('userNav').classList.add('d-none');
+                document.getElementById('logoutNav').classList.add('d-none');
+                
+                showAlert('info', '👋 تم تسجيل الخروج بنجاح');
+                
+            } catch (error) {
+                console.error('Logout error:', error);
+            }
+        }
+        
+        async function handleAnalysis(e) {
+            e.preventDefault();
+            
+            const query = document.getElementById('analysisQuery').value;
+            const analysisType = document.getElementById('analysisType').value;
+            
+            if (!query.trim()) {
+                showAlert('warning', '📝 يرجى إدخال استعلام للتحليل');
+                return;
+            }
+            
+            try {
+                showLoadingModal();
+                
+                const response = await fetch('/api/ai/analyze', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': `Bearer ${authToken}`
+                    },
+                    body: JSON.stringify({
+                        query: query,
+                        analysis_type: analysisType,
+                        language: 'ar',
+                        max_results: 100
+                    })
+                });
+                
+                const result = await response.json();
+                
+                hideLoadingModal();
+                
+                if (result.success) {
+                    displayAnalysisResults(result);
+                } else {
+                    showAlert('danger', result.error || '❌ فشل في التحليل');
+                }
+                
+            } catch (error) {
+                hideLoadingModal();
+                showAlert('danger', '🔧 خطأ في الاتصال بالخادم');
+                console.error('Analysis error:', error);
+            }
+        }
+        
+        function displayAnalysisResults(result) {
+            const resultsSection = document.getElementById('resultsSection');
+            const resultsContent = document.getElementById('resultsContent');
+            
+            let html = '';
+            
+            // Summary
+            if (result.summary) {
+                html += `
+                    <div class="alert alert-info">
+                        <h5><i class="fas fa-info-circle me-2"></i>ملخص التحليل</h5>
+                        <p><strong>عدد السجلات:</strong> ${result.summary.data_overview?.rows || 'غير محدد'}</p>
+                        <p><strong>عدد الأعمدة:</strong> ${result.summary.data_overview?.columns || 'غير محدد'}</p>
+                        <p><strong>جودة البيانات:</strong> ${result.summary.data_quality?.quality_score || 'غير محدد'}%</p>
+                    </div>
+                `;
+            }
+            
+            // Insights
+            if (result.insights && result.insights.length > 0) {
+                html += `
+                    <div class="alert alert-success">
+                        <h5><i class="fas fa-lightbulb me-2"></i>الرؤى المكتسبة</h5>
+                        <ul class="mb-0">
+                            ${result.insights.map(insight => `<li>${insight}</li>`).join('')}
+                        </ul>
+                    </div>
+                `;
+            }
+            
+            // Recommendations
+            if (result.recommendations && result.recommendations.length > 0) {
+                html += `
+                    <div class="alert alert-warning">
+                        <h5><i class="fas fa-star me-2"></i>التوصيات</h5>
+                        <ul class="mb-0">
+                            ${result.recommendations.map(rec => `<li>${rec}</li>`).join('')}
+                        </ul>
+                    </div>
+                `;
+            }
+            
+            // Security warnings
+            if (result.security_warnings && result.security_warnings.length > 0) {
+                html += `
+                    <div class="alert alert-danger">
+                        <h5><i class="fas fa-shield-alt me-2"></i>تنبيهات أمنية</h5>
+                        <ul class="mb-0">
+                            ${result.security_warnings.map(warning => `<li>${warning}</li>`).join('')}
+                        </ul>
+                    </div>
+                `;
+            }
+            
+            // Data table
+            if (result.data && result.data.rows && result.data.rows.length > 0) {
+                html += `
+                    <div class="table-responsive">
+                        <table class="table table-striped">
+                            <thead class="table-dark">
+                                <tr>
+                                    ${result.data.columns.map(col => `<th>${col}</th>`).join('')}
+                                </tr>
+                            </thead>
+                            <tbody>
+                                ${result.data.rows.slice(0, 20).map(row => `
+                                    <tr>
+                                        ${result.data.columns.map(col => `<td>${row[col] || '-'}</td>`).join('')}
+                                    </tr>
+                                `).join('')}
+                            </tbody>
+                        </table>
+                        ${result.data.total_rows > 20 ? `<p class="text-muted">عرض أول 20 سجل من أصل ${result.data.total_rows} سجل</p>` : ''}
+                    </div>
+                `;
+            }
+            
+            resultsContent.innerHTML = html;
+            resultsSection.classList.remove('d-none');
+            
+            // Scroll to results
+            resultsSection.scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        async function loadDatabaseOverview() {
+            try {
+                showLoading();
+                
+                const response = await fetch('/api/database/overview', {
+                    headers: {
+                        'Authorization': `Bearer ${authToken}`
+                    }
+                });
+                
+                const result = await response.json();
+                
+                hideLoading();
+                
+                if (result.success) {
+                    let html = `
+                        <div class="modal fade" id="databaseModal" tabindex="-1">
+                            <div class="modal-dialog modal-lg">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h5 class="modal-title">
+                                            <i class="fas fa-database me-2"></i>
+                                            نظرة عامة على قاعدة البيانات
+                                        </h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <div class="card">
+                                                    <div class="card-body text-center">
+                                                        <h4 class="text-primary">${result.data.total_tables}</h4>
+                                                        <p>إجمالي الجداول</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="card">
+                                                    <div class="card-body text-center">
+                                                        <h4 class="text-success">${result.data.database_name}</h4>
+                                                        <p>اسم قاعدة البيانات</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <h6 class="mt-4">قائمة الجداول:</h6>
+                                        <div class="table-responsive">
+                                            <table class="table table-sm">
+                                                <thead>
+                                                    <tr>
+                                                        <th>اسم الجدول</th>
+                                                        <th>عدد الأعمدة</th>
+                                                        <th>أعمدة مهمة</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    ${result.data.tables_summary.map(table => `
+                                                        <tr>
+                                                            <td><strong>${table.name}</strong></td>
+                                                            <td>${table.columns_count}</td>
+                                                            <td>${table.key_columns?.join(', ') || '-'}</td>
+                                                        </tr>
+                                                    `).join('')}
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                        
+                                        ${result.data.key_insights?.length ? `
+                                            <div class="alert alert-info mt-3">
+                                                <h6>رؤى مهمة:</h6>
+                                                <ul class="mb-0">
+                                                    ${result.data.key_insights.map(insight => `<li>${insight}</li>`).join('')}
+                                                </ul>
+                                            </div>
+                                        ` : ''}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    
+                    document.body.insertAdjacentHTML('beforeend', html);
+                    new bootstrap.Modal(document.getElementById('databaseModal')).show();
+                    
+                    // Clean up modal after hide
+                    document.getElementById('databaseModal').addEventListener('hidden.bs.modal', function() {
+                        this.remove();
+                    });
+                } else {
+                    showAlert('danger', result.error || '❌ فشل في جلب معلومات قاعدة البيانات');
+                }
+                
+            } catch (error) {
+                hideLoading();
+                showAlert('danger', '🔧 خطأ في الاتصال بالخادم');
+                console.error('Database overview error:', error);
+            }
+        }
+        
+        function showAlert(type, message) {
+            const alertDiv = document.getElementById('loginAlert');
+            alertDiv.innerHTML = `
+                <div class="alert alert-${type} alert-dismissible fade show" role="alert">
+                    ${message}
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            `;
+        }
+        
+        function showLoading() {
+            document.querySelector('.btn[type="submit"]').innerHTML = 
+                '<i class="fas fa-spinner fa-spin me-2"></i>جاري التحميل...';
+        }
+        
+        function hideLoading() {
+            const submitBtn = document.querySelector('.btn[type="submit"]');
+            if (submitBtn) {
+                submitBtn.innerHTML = '<i class="fas fa-sign-in-alt me-2"></i>دخول النظام';
+            }
+        }
+        
+        function showLoadingModal() {
+            new bootstrap.Modal(document.getElementById('loadingModal')).show();
+        }
+        
+        function hideLoadingModal() {
+            bootstrap.Modal.getInstance(document.getElementById('loadingModal'))?.hide();
+        }
+        
+        async function loadPredefinedReports() {
+            try {
+                const response = await fetch('/api/reports/predefined', {
+                    headers: { 'Authorization': `Bearer ${authToken}` }
+                });
+                const result = await response.json();
+                
+                if (result.success) {
+                    showAlert('info', '📋 التقارير الجاهزة متاحة للعرض');
+                }
+            } catch (error) {
+                showAlert('danger', '❌ خطأ في جلب التقارير');
+            }
+        }
+        
+        async function loadSecurityReport() {
+            try {
+                const response = await fetch('/api/security/report', {
+                    headers: { 'Authorization': `Bearer ${authToken}` }
+                });
+                const result = await response.json();
+                
+                if (result.success) {
+                    showAlert('success', '🛡️ تقرير الأمان متاح للمديرين المخولين');
+                } else {
+                    showAlert('warning', result.error || '⚠️ غير مخول لعرض تقارير الأمان');
+                }
+            } catch (error) {
+                showAlert('danger', '❌ خطأ في جلب تقرير الأمان');
+            }
+        }
+    </script>
+</body>
+</html>

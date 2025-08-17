@@ -1,0 +1,414 @@
+# 🤖 مساعد دلمون الذكي - Git Ignore File
+
+# ================================
+# 🔐 ملفات الإعدادات الحساسة
+# ================================
+.env
+.env.local
+.env.production
+config/secrets.py
+*.key
+*.pem
+*.p12
+*.pfx
+
+# ================================
+# 🗄️ قواعد البيانات المحلية
+# ================================
+*.db
+*.sqlite
+*.sqlite3
+database.db
+local.db
+
+# ================================
+# 🐍 Python
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ================================
+# 🧪 Testing & Coverage
+# ================================
+.tox/
+.nox/
+.coverage
+.pytest_cache/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+htmlcov/
+.coverage.*
+
+# ================================
+# 📋 Logs & Temporary Files
+# ================================
+logs/
+*.log
+*.log.*
+log/
+temp/
+tmp/
+.tmp/
+*.tmp
+*.temp
+*.pid
+*.seed
+*.pid.lock
+
+# ================================
+# 🌐 Web & Static Files (Generated)
+# ================================
+.sass-cache/
+.webassets-cache
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ================================
+# 💾 Backups & Archives
+# ================================
+backups/
+*.backup
+*.bak
+*.swp
+*.swo
+*~
+*.orig
+*.rej
+
+# ================================
+# 📁 Upload & Export Directories
+# ================================
+uploads/
+exports/
+downloads/
+media/
+static/uploads/
+
+# ================================
+# 🔧 IDE & Editor Files
+# ================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ================================
+# 🐳 Docker
+# ================================
+Dockerfile.local
+docker-compose.override.yml
+.dockerignore.local
+
+# ================================
+# ☁️ Cloud & Deployment
+# ================================
+.aws/
+.gcp/
+.azure/
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# ================================
+# 📊 Monitoring & Analytics
+# ================================
+.monitoring/
+analytics/
+metrics/
+performance/
+
+# ================================
+# 🔄 Cache Files
+# ================================
+.cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+cython_debug/
+
+# ================================
+# 📦 Package Managers
+# ================================
+pip-log.txt
+pip-delete-this-directory.txt
+.pip-cache/
+
+# ================================
+# 🧬 Virtual Environments
+# ================================
+.env/
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pyvenv.cfg
+
+# ================================
+# 📱 Mobile & Cross-platform
+# ================================
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+.dart_tool/
+
+# ================================
+# 🎨 Design & Assets (Working Files)
+# ================================
+*.psd
+*.ai
+*.sketch
+*.fig
+*.xd
+
+# ================================
+# 📧 Email Templates (Compiled)
+# ================================
+emails/compiled/
+mail/compiled/
+
+# ================================
+# 🌍 Internationalization (Compiled)
+# ================================
+*.mo
+*.pot
+locale/*/LC_MESSAGES/*.mo
+
+# ================================
+# 🔍 Search Indexes
+# ================================
+.search_index/
+elasticsearch/
+whoosh_index/
+
+# ================================
+# 📈 Reports & Analytics (Generated)
+# ================================
+reports/generated/
+analytics/output/
+stats/
+
+# ================================
+# 🚀 PM2 & Process Management
+# ================================
+.pm2/
+ecosystem.config.local.js
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ================================
+# 🧮 Jupyter Notebooks
+# ================================
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+profile_default/
+ipython_config.py
+
+# ================================
+# 🎯 Performance & Profiling
+# ================================
+.prof
+.profile
+*.profile
+prof/
+profiling/
+
+# ================================
+# 🔐 Security & Certificates
+# ================================
+ssl/
+certificates/
+keys/
+*.crt
+*.csr
+*.key
+*.pub
+*.cert
+
+# ================================
+# 📊 Data & ML Models
+# ================================
+data/raw/
+data/processed/
+models/
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+
+# ================================
+# 🎛️ Configuration Overrides
+# ================================
+config/local.py
+config/development.py
+config/production.local.py
+settings/local.py
+
+# ================================
+# 🔄 Migration & Schema Files
+# ================================
+migrations/versions/
+alembic/versions/
+schema/generated/
+
+# ================================
+# 🧪 Test Data & Fixtures
+# ================================
+test_data/
+fixtures/local/
+mock_data/
+
+# ================================
+# 📱 Mobile App Build
+# ================================
+ios/
+android/
+.expo/
+.expo-shared/
+
+# ================================
+# 🌐 Browser Extension Files
+# ================================
+extension/build/
+extension/dist/
+*.crx
+*.xpi
+
+# ================================
+# 📋 Documentation (Generated)
+# ================================
+docs/_build/
+docs/build/
+site/
+_site/
+
+# ================================
+# 🔍 Search & Indexing
+# ================================
+.search/
+search_index/
+*.index
+
+# ================================
+# 🎨 Compiled Assets
+# ================================
+static/css/compiled/
+static/js/compiled/
+assets/compiled/
+
+# ================================
+# 🔄 Workflow & Automation
+# ================================
+.github/workflows/local.yml
+.gitlab-ci.local.yml
+Jenkinsfile.local
+
+# ================================
+# 🎯 Performance Monitoring
+# ================================
+.newrelic/
+.datadog/
+performance/
+
+# ================================
+# 🧪 Local Testing
+# ================================
+.pytest_cache/
+.coverage.*
+test-results/
+coverage/
+
+# ================================
+# 📦 Distribution
+# ================================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ================================
+# 🏗️ Build Tools
+# ================================
+.grunt/
+.webpack/
+.parcel-cache/
+.next/
+.nuxt/
+
+# ================================
+# 💻 OS Specific
+# ================================
+# Windows
+*.lnk
+desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.AppleDouble
+.LSOverride
+Icon?
+
+# Linux
+.fuse_hidden*
+.directory
+.Trash-*
+
+# ================================
+# 🔧 Local Development Only
+# ================================
+local_settings.py
+development.db
+test.db
+debug.log
+local.log
+
+# ================================
+# 🎯 Custom Project Ignores
+# ================================
+# أضف هنا أي ملفات خاصة بالمشروع
+custom_configs/
+private_keys/
+local_data/
+personal_notes.md
+TODO.local.md
