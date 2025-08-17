@@ -426,6 +426,69 @@ def dashboard_summary():
             'error': str(e)
         })
 
+# Authentication endpoints
+@app.route('/api/auth/login', methods=['POST'])
+def login():
+    """تسجيل الدخول"""
+    try:
+        data = request.get_json()
+        username = data.get('username', '')
+        password = data.get('password', '')
+        
+        # Demo users for testing (in production, check against database)
+        demo_users = {
+            'admin': {'password': 'admin123', 'role': 'مدير عام', 'level': 'red'},
+            'manager': {'password': 'manager123', 'role': 'مدير', 'level': 'yellow'},
+            'user': {'password': 'user123', 'role': 'موظف', 'level': 'green'}
+        }
+        
+        if username in demo_users and demo_users[username]['password'] == password:
+            session['user'] = {
+                'username': username,
+                'role': demo_users[username]['role'],
+                'level': demo_users[username]['level'],
+                'login_time': datetime.now().isoformat()
+            }
+            
+            return jsonify({
+                'success': True,
+                'message': 'تم تسجيل الدخول بنجاح',
+                'user': session['user']
+            })
+        else:
+            return jsonify({
+                'success': False,
+                'error': 'اسم المستخدم أو كلمة المرور غير صحيحة'
+            })
+            
+    except Exception as e:
+        return jsonify({
+            'success': False,
+            'error': str(e)
+        })
+
+@app.route('/api/auth/logout', methods=['POST'])
+def logout():
+    """تسجيل الخروج"""
+    session.clear()
+    return jsonify({
+        'success': True,
+        'message': 'تم تسجيل الخروج بنجاح'
+    })
+
+@app.route('/api/auth/status')
+def auth_status():
+    """حالة المصادقة"""
+    if 'user' in session:
+        return jsonify({
+            'authenticated': True,
+            'user': session['user']
+        })
+    else:
+        return jsonify({
+            'authenticated': False
+        })
+
 @app.route('/api/ai/analyze', methods=['POST'])
 def ai_analyze():
     """تحليل البيانات بالذكاء الاصطناعي"""
